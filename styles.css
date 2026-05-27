@@ -1576,7 +1576,7 @@ section { padding: 100px 32px; }
 /* Service detail sections */
 .svc-detail {
   background: var(--linen);
-  padding: 80px 32px;
+  padding: 100px 64px;
 }
 
 .svc-detail-dark {
@@ -1588,7 +1588,7 @@ section { padding: 100px 32px; }
   margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 80px;
+  gap: 100px;
   align-items: center;
 }
 
@@ -1601,15 +1601,15 @@ section { padding: 100px 32px; }
   letter-spacing: 0.18em;
   font-weight: 700;
   text-transform: uppercase;
-  margin-bottom: 16px;
+  margin-bottom: 20px;
 }
 
 .svc-detail-text h2 {
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: clamp(2rem, 3vw, 2.8rem);
+  font-size: clamp(2.2rem, 3.2vw, 3.2rem);
   font-weight: 700;
   color: var(--dark);
-  margin-bottom: 20px;
+  margin-bottom: 24px;
   line-height: 1.1;
   letter-spacing: -0.01em;
 }
@@ -1619,8 +1619,9 @@ section { padding: 100px 32px; }
 .svc-detail-text p {
   font-size: 0.95rem;
   color: var(--muted);
-  line-height: 1.82;
-  margin-bottom: 32px;
+  line-height: 1.85;
+  margin-bottom: 36px;
+  max-width: 460px;
 }
 
 .svc-detail-dark .svc-detail-text p { color: rgba(255,255,255,0.55); }
@@ -1630,7 +1631,7 @@ section { padding: 100px 32px; }
   background: var(--accent);
   color: #fff;
   text-decoration: none;
-  padding: 16px 28px;
+  padding: 18px 32px;
   font-size: 0.72rem;
   letter-spacing: 0.12em;
   font-weight: 700;
@@ -1641,11 +1642,18 @@ section { padding: 100px 32px; }
 
 .btn-svc-cta:hover { background: var(--accent-d); }
 
+.svc-detail-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .svc-img-placeholder {
   width: 100%;
-  aspect-ratio: 4/3;
+  max-width: 520px;
+  aspect-ratio: 1 / 1;
   background: var(--linen-2);
-  border-radius: 10px;
+  border-radius: 12px;
 }
 
 .svc-img-dark {
