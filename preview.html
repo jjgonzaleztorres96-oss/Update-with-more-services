@@ -1676,6 +1676,100 @@ section { padding: 100px 32px; }
   background: rgba(255,255,255,0.07);
 }
 
+/* Commercial Painting section */
+.svc-commercial { background: var(--linen); }
+
+.svc-commercial-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+  padding: 100px 64px;
+}
+
+.svc-commercial .svc-detail-text p + p { margin-top: 20px; }
+
+.svc-checklist {
+  list-style: none;
+  margin: 28px 0 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.svc-checklist li {
+  font-size: 0.95rem;
+  color: var(--text);
+  padding-left: 20px;
+  position: relative;
+}
+
+.svc-checklist li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.svc-commercial-card {
+  background: #0d1117;
+  border-radius: 12px;
+  padding: 40px 36px;
+}
+
+.svc-commercial-card-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 28px;
+}
+
+.svc-commercial-features {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.svc-comm-feat {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.svc-comm-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background: rgba(196,96,42,0.15);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+}
+
+.svc-comm-icon svg { width: 18px; height: 18px; }
+
+.svc-comm-feat strong {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.svc-comm-feat p {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.55;
+  margin: 0;
+}
+
 /* ── Page hero (inner pages) ── */
 .page-hero {
   background: var(--dark);
@@ -2837,6 +2931,61 @@ section { padding: 100px 32px; }
         <h2>Expert Spray Finishes</h2>
         <p>We use professional HVLP spray equipment to deliver factory-quality finishes on cabinetry, built-ins, doors, trim, and millwork. Spray finishing achieves a level of smoothness that brush and roller simply cannot — no brush marks, no texture, just glass-smooth results.</p>
         <a href="index.html#contact" class="btn-svc-cta">GET FREE ESTIMATE — UNDER 12H &nbsp;→</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Commercial Painting — linen, text left / feature card right -->
+  <section class="svc-detail svc-commercial">
+    <div class="svc-commercial-inner">
+      <div class="svc-detail-text">
+        <div class="svc-detail-label">
+          <span class="svc-label-line"></span>
+          <span>OFFICES, RETAIL &amp; MULTI-UNIT</span>
+        </div>
+        <h2>Commercial Painting</h2>
+        <p>We work with property managers, business owners, and condo boards across the GTA on commercial and multi-unit painting projects of all sizes. Every job is priced clearly, staffed properly, and completed on schedule.</p>
+        <p>We offer flexible scheduling — including evenings and weekends — to minimise disruption to tenants and customers. Full surface prep, low-VOC paint options, and cleanup are included on every commercial job.</p>
+        <ul class="svc-checklist">
+          <li>Office spaces &amp; retail fit-outs</li>
+          <li>Condo corridors, lobbies &amp; amenity rooms</li>
+          <li>Multi-unit residential buildings</li>
+          <li>Flexible after-hours scheduling</li>
+          <li>Volume pricing available</li>
+        </ul>
+        <a href="index.html#contact" class="btn-svc-cta">GET FREE ESTIMATE — UNDER 12H &nbsp;→</a>
+      </div>
+      <div class="svc-commercial-card">
+        <p class="svc-commercial-card-label">WHY CHOOSE US FOR COMMERCIAL WORK</p>
+        <div class="svc-commercial-features">
+          <div class="svc-comm-feat">
+            <div class="svc-comm-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <strong>Fully Insured &amp; WSIB Compliant</strong>
+              <p>Full liability coverage. All documentation provided upfront for your records.</p>
+            </div>
+          </div>
+          <div class="svc-comm-feat">
+            <div class="svc-comm-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <strong>On-Time, On-Budget</strong>
+              <p>Detailed written quotes. No surprises — we flag scope changes before we act on them.</p>
+            </div>
+          </div>
+          <div class="svc-comm-feat">
+            <div class="svc-comm-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <strong>Experienced Commercial Crews</strong>
+              <p>Dedicated teams who understand working around occupied spaces, tenants, and business hours.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
