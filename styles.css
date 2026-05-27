@@ -1466,12 +1466,12 @@ section { padding: 100px 32px; }
 /* ── Services Page ── */
 .svc-overview {
   background: var(--linen);
-  padding: calc(var(--nav-h) + 72px) 32px 80px;
+  padding: calc(var(--nav-h) + 96px) 32px 100px;
 }
 
 .svc-overview-header {
-  max-width: 680px;
-  margin: 0 auto 56px;
+  max-width: 720px;
+  margin: 0 auto 72px;
   text-align: center;
 }
 
@@ -1485,7 +1485,7 @@ section { padding: 100px 32px; }
   letter-spacing: 0.18em;
   font-weight: 700;
   text-transform: uppercase;
-  margin-bottom: 16px;
+  margin-bottom: 20px;
 }
 
 .svc-label-line {
@@ -1498,16 +1498,16 @@ section { padding: 100px 32px; }
 
 .svc-overview-headline {
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: clamp(2.8rem, 4.5vw, 4.2rem);
+  font-size: clamp(3.2rem, 5vw, 5rem);
   font-weight: 700;
   color: var(--dark);
-  margin-bottom: 16px;
+  margin-bottom: 20px;
   line-height: 1.05;
   letter-spacing: -0.02em;
 }
 
 .svc-overview-sub {
-  font-size: 0.98rem;
+  font-size: 1rem;
   color: var(--muted);
   line-height: 1.75;
 }
@@ -1517,13 +1517,13 @@ section { padding: 100px 32px; }
   margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 14px;
+  gap: 16px;
 }
 
 .svc-card {
   background: #fff;
   border-radius: 12px;
-  padding: 32px 36px 28px;
+  padding: 40px 44px 36px;
 }
 
 .svc-card-title {
