@@ -35,132 +35,102 @@
       <div class="gallery-hd">
         <p class="section-label">Our Work</p>
         <h2 class="gallery-hd-title">Project Gallery</h2>
+        <p class="gallery-hd-sub">A selection of projects across Toronto and the GTA.</p>
       </div>
 
-      <div class="gallery-filters">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="interior">Interior</button>
-        <button class="filter-btn" data-filter="exterior">Exterior</button>
-        <button class="filter-btn" data-filter="cabinets">Cabinets</button>
-        <button class="filter-btn" data-filter="commercial">Commercial</button>
+      <div class="gallery-filter-bar">
+        <div class="gallery-filters">
+          <button class="filter-btn active" data-filter="all">All <span class="fc">14</span></button>
+          <button class="filter-btn" data-filter="interior">Interior <span class="fc">9</span></button>
+          <button class="filter-btn" data-filter="exterior">Exterior <span class="fc">5</span></button>
+          <button class="filter-btn" data-filter="cabinets">Cabinets</button>
+          <button class="filter-btn" data-filter="commercial">Commercial</button>
+        </div>
+        <p class="gallery-count"><span id="gc-num">14</span> projects</p>
       </div>
 
       <div class="gallery-grid">
 
-        <div class="gallery-row gal-row-feat">
-          <div class="gallery-card" data-cat="interior">
-            <div class="gc-img" style="background-image:url('gallery-foyer.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Interior</span>
-              <p>Grand Foyer — Vaughan</p>
-            </div>
-          </div>
-          <div class="gallery-card" data-cat="interior">
-            <div class="gc-img" style="background-image:url('gallery-bedroom-gray.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Interior</span>
-              <p>Master Bedroom — Richmond Hill</p>
-            </div>
-          </div>
+        <!-- ── Interior ── -->
+        <div class="gallery-divider" data-for="interior">Interior</div>
+
+        <div class="gallery-card gc-wide" data-cat="interior">
+          <div class="gc-img" style="background-image:url('gallery-foyer.webp')"></div>
+          <span class="gc-badge">Interior</span>
+          <div class="gc-label"><p>Grand Foyer — Vaughan</p></div>
+        </div>
+        <div class="gallery-card" data-cat="interior">
+          <div class="gc-img" style="background-image:url('gallery-bedroom-gray.webp')"></div>
+          <span class="gc-badge">Interior</span>
+          <div class="gc-label"><p>Master Bedroom — Richmond Hill</p></div>
         </div>
 
-        <div class="gallery-row gal-row-equal">
-          <div class="gallery-card" data-cat="interior">
-            <div class="gc-img" style="background-image:url('gallery-room-green.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Interior</span>
-              <p>Guest Room — North York</p>
-            </div>
-          </div>
-          <div class="gallery-card" data-cat="interior">
-            <div class="gc-img" style="background-image:url('gallery-room-pink.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Interior</span>
-              <p>Bedroom Refresh — Woodbridge</p>
-            </div>
-          </div>
-          <div class="gallery-card" data-cat="interior">
-            <div class="gc-img" style="background-image:url('gallery-hallway.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Interior</span>
-              <p>Hallway & Art Wall — King City</p>
-            </div>
-          </div>
+        <div class="gallery-card" data-cat="interior">
+          <div class="gc-img" style="background-image:url('gallery-room-green.webp')"></div>
+          <span class="gc-badge">Interior</span>
+          <div class="gc-label"><p>Guest Room — North York</p></div>
+        </div>
+        <div class="gallery-card" data-cat="interior">
+          <div class="gc-img" style="background-image:url('gallery-room-pink.webp')"></div>
+          <span class="gc-badge">Interior</span>
+          <div class="gc-label"><p>Bedroom Refresh — Woodbridge</p></div>
+        </div>
+        <div class="gallery-card" data-cat="interior">
+          <div class="gc-img" style="background-image:url('gallery-hallway.webp')"></div>
+          <span class="gc-badge">Interior</span>
+          <div class="gc-label"><p>Hallway &amp; Art Wall — King City</p></div>
         </div>
 
-        <div class="gallery-row gal-row-feat gal-row-feat-rev">
-          <div class="gallery-card" data-cat="interior">
-            <div class="gc-img" style="background-image:url('gallery-office.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Interior</span>
-              <p>Modern Office Space — Toronto</p>
-            </div>
-          </div>
-          <div class="gallery-card" data-cat="interior">
-            <div class="gc-img" style="background-image:url('gallery-loft.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Interior</span>
-              <p>Loft Interior — Downtown Toronto</p>
-            </div>
-          </div>
+        <div class="gallery-card gc-wide" data-cat="interior">
+          <div class="gc-img" style="background-image:url('gallery-office.webp')"></div>
+          <span class="gc-badge">Interior</span>
+          <div class="gc-label"><p>Modern Office Space — Toronto</p></div>
+        </div>
+        <div class="gallery-card" data-cat="interior">
+          <div class="gc-img" style="background-image:url('gallery-loft.webp')"></div>
+          <span class="gc-badge">Interior</span>
+          <div class="gc-label"><p>Loft Interior — Downtown Toronto</p></div>
         </div>
 
-        <div class="gallery-row gal-row-equal">
-          <div class="gallery-card" data-cat="interior">
-            <div class="gc-img" style="background-image:url('gallery-room-beige.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Interior</span>
-              <p>Living Room Repaint — Etobicoke</p>
-            </div>
-          </div>
-          <div class="gallery-card" data-cat="interior">
-            <div class="gc-img" style="background-image:url('gallery-hallway2.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Interior</span>
-              <p>Upper Hallway — Vaughan</p>
-            </div>
-          </div>
+        <div class="gallery-card gc-wide" data-cat="interior">
+          <div class="gc-img" style="background-image:url('gallery-room-beige.webp')"></div>
+          <span class="gc-badge">Interior</span>
+          <div class="gc-label"><p>Living Room Repaint — Etobicoke</p></div>
+        </div>
+        <div class="gallery-card" data-cat="interior">
+          <div class="gc-img" style="background-image:url('gallery-hallway2.webp')"></div>
+          <span class="gc-badge">Interior</span>
+          <div class="gc-label"><p>Upper Hallway — Vaughan</p></div>
         </div>
 
-        <div class="gallery-row gal-row-feat">
-          <div class="gallery-card" data-cat="exterior">
-            <div class="gc-img" style="background-image:url('gallery-ext-house.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Exterior</span>
-              <p>Full Exterior Repaint — Toronto</p>
-            </div>
-          </div>
-          <div class="gallery-card" data-cat="exterior">
-            <div class="gc-img" style="background-image:url('gallery-ext-deck.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Exterior</span>
-              <p>Deck &amp; Siding — North York</p>
-            </div>
-          </div>
+        <!-- ── Exterior ── -->
+        <div class="gallery-divider" data-for="exterior">Exterior</div>
+
+        <div class="gallery-card gc-wide" data-cat="exterior">
+          <div class="gc-img" style="background-image:url('gallery-ext-house.webp')"></div>
+          <span class="gc-badge">Exterior</span>
+          <div class="gc-label"><p>Full Exterior Repaint — Toronto</p></div>
+        </div>
+        <div class="gallery-card" data-cat="exterior">
+          <div class="gc-img" style="background-image:url('gallery-ext-deck.webp')"></div>
+          <span class="gc-badge">Exterior</span>
+          <div class="gc-label"><p>Deck &amp; Siding — North York</p></div>
         </div>
 
-        <div class="gallery-row gal-row-equal">
-          <div class="gallery-card" data-cat="exterior">
-            <div class="gc-img" style="background-image:url('gallery-ext-garage-brown.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Exterior</span>
-              <p>Garage Door Refinish — Richmond Hill</p>
-            </div>
-          </div>
-          <div class="gallery-card" data-cat="exterior">
-            <div class="gc-img" style="background-image:url('gallery-ext-porch.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Exterior</span>
-              <p>Front Porch &amp; Trim — Etobicoke</p>
-            </div>
-          </div>
-          <div class="gallery-card" data-cat="exterior">
-            <div class="gc-img" style="background-image:url('gallery-ext-garage-black.webp')"></div>
-            <div class="gc-label">
-              <span class="gc-tag">Exterior</span>
-              <p>Garage Door — Vaughan</p>
-            </div>
-          </div>
+        <div class="gallery-card" data-cat="exterior">
+          <div class="gc-img" style="background-image:url('gallery-ext-garage-brown.webp')"></div>
+          <span class="gc-badge">Exterior</span>
+          <div class="gc-label"><p>Garage Door Refinish — Richmond Hill</p></div>
+        </div>
+        <div class="gallery-card" data-cat="exterior">
+          <div class="gc-img" style="background-image:url('gallery-ext-porch.webp')"></div>
+          <span class="gc-badge">Exterior</span>
+          <div class="gc-label"><p>Front Porch &amp; Trim — Etobicoke</p></div>
+        </div>
+        <div class="gallery-card" data-cat="exterior">
+          <div class="gc-img" style="background-image:url('gallery-ext-garage-black.webp')"></div>
+          <span class="gc-badge">Exterior</span>
+          <div class="gc-label"><p>Garage Door — Vaughan</p></div>
         </div>
 
       </div>
@@ -244,13 +214,17 @@
         document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         const filter = btn.dataset.filter;
+        let count = 0;
         document.querySelectorAll('.gallery-card').forEach(card => {
-          card.style.display = (filter === 'all' || card.dataset.cat === filter) ? '' : 'none';
+          const show = filter === 'all' || card.dataset.cat === filter;
+          card.style.display = show ? '' : 'none';
+          if (show) count++;
         });
-        document.querySelectorAll('.gallery-row').forEach(row => {
-          const visible = [...row.querySelectorAll('.gallery-card')].some(c => c.style.display !== 'none');
-          row.style.display = visible ? '' : 'none';
+        document.querySelectorAll('.gallery-divider').forEach(d => {
+          d.style.display = (filter === 'all' || d.dataset.for === filter) ? '' : 'none';
         });
+        const numEl = document.getElementById('gc-num');
+        if (numEl) numEl.textContent = count;
       });
     });
 
