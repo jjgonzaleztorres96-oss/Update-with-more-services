@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — BrightCoat Painters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Bright<span>Coat</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="areas.html">Areas</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="index.html#contact" class="nav-cta">Get a Quote</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <p class="section-label">Our Work</p>
+      <h1>Every Project<br><em>Tells a Story</em></h1>
+      <p class="section-sub">Browse finished projects across interior, exterior, commercial, and cabinet work. Your home could be next.</p>
+    </div>
+  </div>
+
+  <section class="gallery-section">
+    <div class="section-inner">
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="interior">Interior</button>
+        <button class="filter-btn" data-filter="exterior">Exterior</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="cabinets">Cabinets</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card tall" data-cat="interior">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Interior</span><p>Living Room Refresh — Oak Park</p></div>
+        </div>
+        <div class="gallery-card" data-cat="exterior">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Exterior</span><p>Full Exterior — Lincoln Square</p></div>
+        </div>
+        <div class="gallery-card" data-cat="cabinets">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Cabinets</span><p>Kitchen Refinish — River North</p></div>
+        </div>
+        <div class="gallery-card" data-cat="commercial">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Commercial</span><p>Office Suite — Loop District</p></div>
+        </div>
+        <div class="gallery-card tall" data-cat="exterior">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Exterior</span><p>Victorian Repaint — Evanston</p></div>
+        </div>
+        <div class="gallery-card" data-cat="interior">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Interior</span><p>Master Bedroom — Wicker Park</p></div>
+        </div>
+        <div class="gallery-card" data-cat="cabinets">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Cabinets</span><p>Bathroom Vanity — Lakeview</p></div>
+        </div>
+        <div class="gallery-card" data-cat="interior">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Interior</span><p>Open Plan — West Loop</p></div>
+        </div>
+        <div class="gallery-card" data-cat="commercial">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Commercial</span><p>Restaurant Interior — Fulton Market</p></div>
+        </div>
+        <div class="gallery-card tall" data-cat="interior">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Interior</span><p>Stairwell &amp; Hallway — Hyde Park</p></div>
+        </div>
+        <div class="gallery-card" data-cat="exterior">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Exterior</span><p>Ranch Home — Naperville</p></div>
+        </div>
+        <div class="gallery-card" data-cat="cabinets">
+          <div class="gallery-img"></div>
+          <div class="gallery-label"><span class="gallery-tag">Cabinets</span><p>Built-in Shelves — Lincoln Park</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" id="contact">
+    <div class="section-inner">
+      <div class="cta-inner">
+        <div>
+          <h2>Like What You See?</h2>
+          <p>Get a free estimate and let's talk about what we can do for your space.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="tel:+15550001234" class="btn btn-dark">Call (555) 000-1234</a>
+          <a href="mailto:hello@brightcoat.com" class="btn btn-outline">Send an Email</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <a href="index.html" class="footer-logo">Bright<span>Coat</span></a>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="areas.html">Areas</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+      <p class="footer-copy">© 2026 BrightCoat Painters</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.gallery-card').forEach(card => {
+          card.style.display = (filter === 'all' || card.dataset.cat === filter) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
