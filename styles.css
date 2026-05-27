@@ -220,6 +220,18 @@ nav {
   .nav-phone, .nav-sep, .nav-socials, .nav-cta { display: none; }
   .hamburger { display: flex; }
   #menu-toggle:checked ~ .mobile-menu { display: flex; }
+  /* Center logo on mobile */
+  .nav-inner {
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+  .hamburger {
+    position: absolute;
+    right: 32px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
 }
 
 /* ── Buttons ── */
