@@ -2100,40 +2100,7 @@ section { padding: 100px 32px; }
   .quote-checks { gap: 16px; }
 }
 
-#page-index { display: none; }
-#page-services { display: none; }
-#page-gallery { display: none; }
-#page-areas { display: none; }
-#page-blog { display: none; }
-#page-index { display: block; }
-:target#page-index { display: block; }
-:root:has(#page-index:target) #page-services { display: none; }
-:root:has(#page-index:target) #page-gallery { display: none; }
-:root:has(#page-index:target) #page-areas { display: none; }
-:root:has(#page-index:target) #page-blog { display: none; }
-:target#page-services { display: block; }
-:root:has(#page-services:target) #page-index { display: none; }
-:root:has(#page-services:target) #page-gallery { display: none; }
-:root:has(#page-services:target) #page-areas { display: none; }
-:root:has(#page-services:target) #page-blog { display: none; }
-:target#page-gallery { display: block; }
-:root:has(#page-gallery:target) #page-index { display: none; }
-:root:has(#page-gallery:target) #page-services { display: none; }
-:root:has(#page-gallery:target) #page-areas { display: none; }
-:root:has(#page-gallery:target) #page-blog { display: none; }
-:target#page-areas { display: block; }
-:root:has(#page-areas:target) #page-index { display: none; }
-:root:has(#page-areas:target) #page-services { display: none; }
-:root:has(#page-areas:target) #page-gallery { display: none; }
-:root:has(#page-areas:target) #page-blog { display: none; }
-:target#page-blog { display: block; }
-:root:has(#page-blog:target) #page-index { display: none; }
-:root:has(#page-blog:target) #page-services { display: none; }
-:root:has(#page-blog:target) #page-gallery { display: none; }
-:root:has(#page-blog:target) #page-areas { display: none; }
-
 .page-section { display: none; }
-#page-index { display: block; }
 </style>
 </head>
 <body>
@@ -3607,5 +3574,30 @@ section { padding: 100px 32px; }
     </div>
   </footer>
 </div>
+<script>
+
+(function() {
+  function showPage(hash) {
+    var id = (hash || '#page-index').replace('#', '');
+    document.querySelectorAll('.page-section').forEach(function(s) {
+      s.style.display = 'none';
+    });
+    var target = document.getElementById(id);
+    if (target) {
+      target.style.display = 'block';
+      window.scrollTo(0, 0);
+    } else {
+      // fallback to index
+      var idx = document.getElementById('page-index');
+      if (idx) idx.style.display = 'block';
+    }
+  }
+  showPage(window.location.hash);
+  window.addEventListener('hashchange', function() {
+    showPage(window.location.hash);
+  });
+})();
+
+</script>
 </body>
 </html>
