@@ -15,7 +15,7 @@
   --text:     #2a2622;
   --radius:   4px;
   --max:      1280px;
-  --nav-h:    72px;
+  --nav-h:    90px;
 }
 
 html { scroll-behavior: smooth; }
@@ -70,7 +70,7 @@ nav {
 }
 
 .logo-img {
-  height: 54px;
+  height: 81px;
   width: auto;
   flex-shrink: 0;
 }
@@ -664,7 +664,7 @@ footer { background: var(--dark); padding: 48px 32px; }
 }
 
 .footer-logo-img {
-  height: 50px;
+  height: 75px;
   width: auto;
   opacity: 0.85;
   transition: opacity 0.2s;
