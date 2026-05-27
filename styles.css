@@ -1318,6 +1318,7 @@ section { padding: 100px 32px; }
 
 /* ── CTA Band ── */
 .cta-band { background: var(--accent); padding: 80px 32px; }
+.cta-band-sm { padding: 48px 32px; }
 
 .cta-inner {
   max-width: var(--max);
