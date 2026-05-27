@@ -6,7 +6,7 @@
   <title>Services — Cornerstone Painting</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -14,159 +14,198 @@
   <!-- Nav -->
   <nav>
     <div class="nav-inner">
-      <a href="index.html" class="logo"><img src="logo.webp" alt="Cornerstone Painting" class="logo-img"></a>
+      <a href="index.html" class="logo">
+        <img src="logo.webp" alt="Cornerstone Painting" class="logo-img">
+      </a>
       <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
         <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="index.html#about">About</a></li>
         <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
         <li><a href="areas.html">Areas</a></li>
         <li><a href="blog.html">Blog</a></li>
-        <li><a href="index.html#contact" class="nav-cta">Get a Quote</a></li>
       </ul>
+      <div class="nav-right">
+        <a href="tel:+14372423829" class="nav-phone">437-242-3829</a>
+        <div class="nav-sep"></div>
+        <div class="nav-socials">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.28 8.28 0 0 0 4.84 1.54V6.79a4.85 4.85 0 0 1-1.07-.1z"/></svg></a>
+        </div>
+        <div class="nav-sep"></div>
+        <a href="index.html#contact" class="nav-cta">Free Quote</a>
+      </div>
+      <label class="hamburger" for="menu-toggle"><span></span><span></span><span></span></label>
     </div>
   </nav>
 
-  <!-- Page Hero -->
-  <div class="page-hero">
-    <div class="page-hero-inner">
-      <p class="section-label">Our Services</p>
-      <h1>Every Surface,<br><em>Done Right</em></h1>
-      <p class="section-sub">Whether you're refreshing a single room or repainting your entire exterior, we bring the same care and craftsmanship to every project.</p>
-    </div>
+  <input type="checkbox" id="menu-toggle" />
+  <div class="mobile-menu">
+    <a href="services.html">Services</a>
+    <a href="index.html#about">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="index.html#reviews">Reviews</a>
+    <a href="areas.html">Areas</a>
+    <a href="blog.html">Blog</a>
+    <a href="index.html#contact" class="m-cta">Free Quote</a>
   </div>
 
-  <!-- Full Services -->
-  <section class="services-full" id="all-services">
-    <div class="section-inner">
-      <div class="services-full-grid">
+  <!-- Floating phone -->
+  <a href="tel:+14372423829" class="float-cta" aria-label="Call us">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>
+  </a>
 
-        <div class="service-full-card" id="interior">
-          <p class="card-num">01</p>
-          <h3>Interior Painting</h3>
-          <p>We handle walls, ceilings, trim, doors, and cabinets with careful masking and thorough clean-up — so you're not left doing any extra work when we leave.</p>
-          <ul class="service-features">
-            <li>Living rooms, bedrooms &amp; hallways</li>
-            <li>Kitchen &amp; bathroom walls</li>
-            <li>Crown molding &amp; baseboards</li>
-            <li>Cabinet refinishing &amp; repainting</li>
-            <li>Accent walls &amp; decorative finishes</li>
-          </ul>
+  <!-- Services Overview Grid -->
+  <section class="svc-overview">
+    <div class="svc-overview-header">
+      <div class="svc-overview-label">
+        <span class="svc-label-line"></span>
+        <span>WHAT WE DO</span>
+      </div>
+      <h1 class="svc-overview-headline">Our Services</h1>
+      <p class="svc-overview-sub">Professional painting services across Toronto and the GTA. Clear estimates, careful prep, professional results.</p>
+    </div>
+    <div class="svc-overview-grid">
+
+      <div class="svc-card">
+        <h3 class="svc-card-title">Interior Painting</h3>
+        <p>Walls, ceilings, trim, and doors. Full surface prep, furniture protection, and cleanup on every job.</p>
+        <div class="svc-card-actions">
+          <a href="index.html#contact" class="svc-link-primary">GET ESTIMATE &nbsp;→</a>
+          <a href="gallery.html" class="svc-link-secondary">VIEW PHOTOS</a>
         </div>
+      </div>
 
-        <div class="service-full-card" id="exterior">
-          <p class="card-num">02</p>
-          <h3>Exterior Painting</h3>
-          <p>Protect and beautify your home's exterior with coatings built to handle the weather year after year. Power washing and full prep included.</p>
-          <ul class="service-features">
-            <li>Full house siding &amp; facades</li>
-            <li>Trim, shutters &amp; soffits</li>
-            <li>Decks, fences &amp; pergolas</li>
-            <li>Garages &amp; outbuildings</li>
-            <li>Power washing &amp; prep included</li>
-          </ul>
+      <div class="svc-card">
+        <h3 class="svc-card-title">Exterior Painting</h3>
+        <p>Siding, brick, stucco, and trim. Durable coatings suited to Toronto's climate, with full masking included.</p>
+        <div class="svc-card-actions">
+          <a href="index.html#contact" class="svc-link-primary">GET ESTIMATE &nbsp;→</a>
+          <a href="gallery.html" class="svc-link-secondary">VIEW PHOTOS</a>
         </div>
+      </div>
 
-        <div class="service-full-card" id="commercial">
-          <p class="card-num">03</p>
-          <h3>Commercial Painting</h3>
-          <p>Professional results for offices, retail spaces, restaurants, and multi-unit properties. We schedule around you — nights, weekends, or phased.</p>
-          <ul class="service-features">
-            <li>Office &amp; retail interiors</li>
-            <li>Apartment &amp; condo buildings</li>
-            <li>Warehouses &amp; industrial spaces</li>
-            <li>After-hours &amp; weekend scheduling</li>
-            <li>Ongoing maintenance programs</li>
-          </ul>
+      <div class="svc-card">
+        <h3 class="svc-card-title">Cabinet Painting</h3>
+        <p>Kitchen and bathroom cabinets. Doors removed, sanded, primed, and finished for a smooth durable result.</p>
+        <div class="svc-card-actions">
+          <a href="index.html#contact" class="svc-link-primary">GET ESTIMATE &nbsp;→</a>
+          <a href="gallery.html" class="svc-link-secondary">VIEW PHOTOS</a>
         </div>
+      </div>
 
-        <div class="service-full-card">
-          <p class="card-num">04</p>
-          <h3>Cabinet &amp; Trim Refinishing</h3>
-          <p>Give your kitchen or bathroom a premium refresh without the cost of a full renovation. We spray to a factory-smooth finish that holds up to daily use.</p>
-          <ul class="service-features">
-            <li>Kitchen cabinet repainting</li>
-            <li>Bathroom vanity refinishing</li>
-            <li>Built-in bookcase &amp; millwork</li>
-            <li>Color consultation included</li>
-            <li>Hard-wearing lacquer &amp; enamel options</li>
-          </ul>
+      <div class="svc-card">
+        <h3 class="svc-card-title">Expert Spray Finishes</h3>
+        <p>Factory-quality HVLP finishes on cabinetry, built-ins, doors, and millwork. Results a brush can't match.</p>
+        <div class="svc-card-actions">
+          <a href="index.html#contact" class="svc-link-primary">GET ESTIMATE &nbsp;→</a>
+          <a href="gallery.html" class="svc-link-secondary">VIEW PHOTOS</a>
         </div>
+      </div>
 
-        <div class="service-full-card">
-          <p class="card-num">05</p>
-          <h3>Deck &amp; Fence Staining</h3>
-          <p>Preserve and protect your outdoor wood surfaces with penetrating stains and sealers that fight UV, moisture, and mildew over the long haul.</p>
-          <ul class="service-features">
-            <li>Solid &amp; semi-transparent stains</li>
-            <li>Deck sealing &amp; waterproofing</li>
-            <li>Fence painting &amp; staining</li>
-            <li>Stripping &amp; prep for old finishes</li>
-            <li>Annual maintenance packages</li>
-          </ul>
+      <div class="svc-card">
+        <h3 class="svc-card-title">Commercial Painting</h3>
+        <p>Offices, retail, condos, and multi-unit buildings. Flexible scheduling — evenings and weekends available.</p>
+        <div class="svc-card-actions">
+          <a href="index.html#contact" class="svc-link-primary">GET ESTIMATE &nbsp;→</a>
         </div>
+      </div>
 
-        <div class="service-full-card">
-          <p class="card-num">06</p>
-          <h3>Drywall Repair &amp; Prep</h3>
-          <p>Cracks, holes, and water damage properly repaired before we paint — so the final surface is genuinely flawless, not just covered up.</p>
-          <ul class="service-features">
-            <li>Hole &amp; crack patching</li>
-            <li>Skim coating &amp; smoothing</li>
-            <li>Water stain treatment &amp; priming</li>
-            <li>Popcorn ceiling removal</li>
-            <li>Texture matching</li>
-          </ul>
+      <div class="svc-card">
+        <h3 class="svc-card-title">Specialty Services</h3>
+        <p>Drywall repairs, popcorn ceiling removal, taping &amp; painting, and wood staining — all under one roof.</p>
+        <div class="svc-card-actions">
+          <a href="index.html#contact" class="svc-link-primary">GET ESTIMATE &nbsp;→</a>
         </div>
+      </div>
 
+    </div>
+  </section>
+
+  <!-- Interior Painting — linen, text left / img right -->
+  <section class="svc-detail">
+    <div class="svc-detail-inner">
+      <div class="svc-detail-text">
+        <div class="svc-detail-label">
+          <span class="svc-label-line"></span>
+          <span>WALLS, CEILINGS, TRIM &amp; DOORS</span>
+        </div>
+        <h2>Interior Painting</h2>
+        <p>Our interior painting service covers walls, ceilings, trim, doors, and baseboards. We begin every job with thorough surface preparation — patching holes, sanding rough areas, priming bare wood and drywall — because we know a flawless finish starts long before the first coat of paint.</p>
+        <a href="index.html#contact" class="btn-svc-cta">GET FREE ESTIMATE — UNDER 12H &nbsp;→</a>
+      </div>
+      <div class="svc-detail-img">
+        <div class="svc-img-placeholder"></div>
       </div>
     </div>
   </section>
 
-  <!-- Process -->
-  <section class="process-section">
-    <div class="section-inner">
-      <div class="process-header">
-        <p class="section-label">How It Works</p>
-        <h2>Simple from Start to Finish</h2>
-        <p class="section-sub">Four clear steps. No surprises, no hidden costs, no mess left behind.</p>
+  <!-- Exterior Painting — dark, img left / text right -->
+  <section class="svc-detail svc-detail-dark">
+    <div class="svc-detail-inner">
+      <div class="svc-detail-img">
+        <div class="svc-img-placeholder svc-img-dark"></div>
       </div>
-
-      <div class="process-steps">
-        <div class="process-step">
-          <div class="step-num">01</div>
-          <h4>Free Estimate</h4>
-          <p>We visit your property, take measurements, and give you a written quote — usually within 24 hours.</p>
+      <div class="svc-detail-text">
+        <div class="svc-detail-label">
+          <span class="svc-label-line"></span>
+          <span>SIDING, BRICK, STUCCO &amp; TRIM</span>
         </div>
-        <div class="process-step">
-          <div class="step-num">02</div>
-          <h4>Color &amp; Prep</h4>
-          <p>Pick your colors with our guidance. We handle all the prep — patching, sanding, priming, and masking.</p>
-        </div>
-        <div class="process-step">
-          <div class="step-num">03</div>
-          <h4>We Paint</h4>
-          <p>Our crew arrives on time, keeps the site tidy, and applies every coat to spec using premium materials.</p>
-        </div>
-        <div class="process-step">
-          <div class="step-num">04</div>
-          <h4>Final Walkthrough</h4>
-          <p>We inspect the work with you. Any touch-ups are done on the spot before we consider the job complete.</p>
-        </div>
+        <h2>Exterior Painting</h2>
+        <p>Our expert exterior painting revitalizes your home's appearance, increasing its value and making a great first impression. We apply high-quality stains and paints to protect your surfaces from weather damage while maintaining their beauty. Count on our team for punctual project completion and clear communication throughout the process.</p>
+        <a href="index.html#contact" class="btn-svc-cta">GET FREE ESTIMATE — UNDER 12H &nbsp;→</a>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
+  <!-- Cabinet Painting — linen, text left / img right -->
+  <section class="svc-detail">
+    <div class="svc-detail-inner">
+      <div class="svc-detail-text">
+        <div class="svc-detail-label">
+          <span class="svc-label-line"></span>
+          <span>KITCHEN &amp; BATHROOM CABINETS</span>
+        </div>
+        <h2>Cabinet Painting</h2>
+        <p>Transform your kitchen or bathroom without the cost of replacement. We remove all cabinet doors and hardware, sand surfaces to the ideal profile, apply a high-build primer, and finish with a factory-smooth topcoat. The result is a durable, flawless finish that holds up to daily use.</p>
+        <a href="index.html#contact" class="btn-svc-cta">GET FREE ESTIMATE — UNDER 12H &nbsp;→</a>
+      </div>
+      <div class="svc-detail-img">
+        <div class="svc-img-placeholder"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expert Spray Finishes — dark, img left / text right -->
+  <section class="svc-detail svc-detail-dark">
+    <div class="svc-detail-inner">
+      <div class="svc-detail-img">
+        <div class="svc-img-placeholder svc-img-dark"></div>
+      </div>
+      <div class="svc-detail-text">
+        <div class="svc-detail-label">
+          <span class="svc-label-line"></span>
+          <span>KITCHENS, BUILT-INS &amp; MILLWORK</span>
+        </div>
+        <h2>Expert Spray Finishes</h2>
+        <p>We use professional HVLP spray equipment to deliver factory-quality finishes on cabinetry, built-ins, doors, trim, and millwork. Spray finishing achieves a level of smoothness that brush and roller simply cannot — no brush marks, no texture, just glass-smooth results.</p>
+        <a href="index.html#contact" class="btn-svc-cta">GET FREE ESTIMATE — UNDER 12H &nbsp;→</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Band -->
   <section class="cta-band" id="contact">
     <div class="section-inner">
       <div class="cta-inner">
         <div>
-          <h2>Let's Talk About Your Project</h2>
-          <p>Free estimate, no pressure, no hidden fees. We're happy to answer questions before you decide.</p>
+          <h2>Ready to Get Started?</h2>
+          <p>Free estimate, no pressure. We respond within 12 hours with a clear written quote.</p>
         </div>
         <div class="cta-actions">
-          <a href="tel:+15550001234" class="btn btn-dark">Call (555) 000-1234</a>
-          <a href="mailto:hello@cornerstonepainting.com" class="btn btn-outline">Send an Email</a>
+          <a href="tel:+14372423829" class="btn btn-dark">Call 437-242-3829</a>
+          <a href="mailto:hello@cornerstonepainting.com" class="btn btn-outline" style="border-color:rgba(255,255,255,0.4);color:#fff;">Send an Email</a>
         </div>
       </div>
     </div>
@@ -190,11 +229,11 @@
       <div class="footer-col">
         <h5 class="footer-col-head">Services</h5>
         <ul>
-          <li><a href="services.html#interior">Interior Painting</a></li>
-          <li><a href="services.html#exterior">Exterior Painting</a></li>
+          <li><a href="services.html">Interior Painting</a></li>
+          <li><a href="services.html">Exterior Painting</a></li>
           <li><a href="services.html">Cabinet Painting</a></li>
           <li><a href="services.html">Expert Spray Finishes</a></li>
-          <li><a href="services.html#commercial">Commercial Painting</a></li>
+          <li><a href="services.html">Commercial Painting</a></li>
           <li><a href="services.html">Specialty Services</a></li>
         </ul>
       </div>
