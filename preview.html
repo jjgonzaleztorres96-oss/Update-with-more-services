@@ -2634,6 +2634,56 @@ section { padding: 100px 32px; }
 
 .btn-areas-cta:hover { background: var(--accent); color: #fff; }
 
+/* ── Blog Listing ── */
+.blog-listing-section {
+  background: var(--off);
+  padding: calc(var(--nav-h) + 88px) 32px 96px;
+}
+
+.blog-listing-hd { margin-bottom: 60px; }
+
+.blog-listing-title {
+  font-size: clamp(2.4rem, 4vw, 3.6rem);
+  font-style: normal;
+  margin-bottom: 0;
+}
+
+.blog-listing-sub {
+  font-size: 1rem;
+  color: var(--muted);
+  max-width: 560px;
+  margin-top: 16px;
+  line-height: 1.7;
+}
+
+.blog-card-meta {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.blog-card-meta .dot { opacity: 0.45; }
+
+.blog-read-more {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-decoration: none;
+  margin-top: 14px;
+  transition: letter-spacing 0.2s;
+}
+
+.blog-read-more:hover { letter-spacing: 0.14em; }
+
 /* ── Blog ── */
 .blog-section { background: var(--off); }
 
@@ -2714,6 +2764,7 @@ section { padding: 100px 32px; }
   .areas-city-grid { grid-template-columns: repeat(2, 1fr); }
   .blog-featured { grid-template-columns: 1fr; gap: 28px; }
   .blog-grid { grid-template-columns: 1fr 1fr; }
+  .blog-listing-section { padding: calc(var(--nav-h) + 56px) 24px 72px; }
   .services-header { grid-template-columns: 1fr; }
   .why-inner { grid-template-columns: 1fr; gap: 40px; }
   .feat-cards-grid { grid-template-columns: 1fr 1fr; }
@@ -2734,6 +2785,7 @@ section { padding: 100px 32px; }
   .area-city-name { font-size: 1.05rem; }
   .blog-grid { grid-template-columns: 1fr; }
   .blog-featured { grid-template-columns: 1fr; }
+  .blog-listing-section { padding: calc(var(--nav-h) + 40px) 20px 60px; }
   .process-steps { grid-template-columns: 1fr; }
   .footer-links { display: none; }
   .trust-inner { gap: 20px; justify-content: flex-start; }
@@ -4471,97 +4523,70 @@ section { padding: 100px 32px; }
     </div>
   </nav>
 
-  <div class="page-hero">
-    <div class="page-hero-inner">
-      <p class="section-label">Paint Talk</p>
-      <h1>Tips, Trends<br>&amp; <em>Project Stories</em></h1>
-      <p class="section-sub">Practical advice from professional painters — color guides, prep tips, seasonal maintenance, and a look behind the scenes of our biggest projects.</p>
-    </div>
-  </div>
+  <a href="tel:+14372423829" class="float-phone" aria-label="Call us">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.87a16 16 0 0 0 5.94 5.94l1.78-1.78a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
 
-  <section class="blog-section">
+  <section class="blog-listing-section">
     <div class="section-inner">
 
-      <!-- Featured post -->
-      <div class="blog-featured">
-        <div class="blog-featured-img">
-          <div class="blog-img-placeholder">
-            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-          </div>
-        </div>
-        <div class="blog-featured-body">
-          <div class="blog-meta"><span class="blog-tag-pill">Color Trends</span><span class="blog-date">May 12, 2026</span><span class="blog-read">7 min read</span></div>
-          <h2>The 2026 Color of the Year — and How to Use It in Your Home</h2>
-          <p>Warm terracotta is having its moment, and for good reason. We break down how to incorporate this year's standout shade into living rooms, kitchens, and exteriors without overdoing it.</p>
-          <a href="#" class="link-arrow">Read the Article</a>
-        </div>
+      <div class="blog-listing-hd">
+        <p class="section-label">Blog</p>
+        <h2 class="blog-listing-title">Painting tips, costs &amp; advice.</h2>
+        <p class="blog-listing-sub">Real answers from a painting contractor who works in Toronto and the GTA every day.</p>
       </div>
 
-      <div class="blog-divider"></div>
-
-      <!-- Post grid -->
       <div class="blog-grid">
-        <article class="blog-card">
-          <div class="blog-card-img"><div class="blog-img-placeholder sm"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div></div>
-          <div class="blog-card-body">
-            <div class="blog-meta"><span class="blog-tag-pill">Prep &amp; Repair</span><span class="blog-date">Apr 28, 2026</span></div>
-            <h3>Why Surface Prep Is 80% of a Good Paint Job</h3>
-            <p>Most DIY paint jobs fail at the prep stage. Here's what professionals do before a single drop of paint hits the wall.</p>
-            <a href="#" class="link-arrow">Read More</a>
-          </div>
-        </article>
 
-        <article class="blog-card">
-          <div class="blog-card-img"><div class="blog-img-placeholder sm"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div></div>
-          <div class="blog-card-body">
-            <div class="blog-meta"><span class="blog-tag-pill">Exterior</span><span class="blog-date">Apr 10, 2026</span></div>
-            <h3>The Best Time of Year to Paint Your Home's Exterior</h3>
-            <p>Temperature, humidity, and direct sunlight all affect how paint cures. We break down the ideal painting window by season.</p>
-            <a href="#" class="link-arrow">Read More</a>
-          </div>
-        </article>
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Pricing</span><span class="dot">&middot;</span><span>April 2026</span></div><h3>How Much Does Interior Painting Cost in Toronto?</h3><p>After years of quoting interior jobs across Toronto, I can tell you the honest numbers — what affects the price and what you should watch out for.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
 
-        <article class="blog-card">
-          <div class="blog-card-img"><div class="blog-img-placeholder sm"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div></div>
-          <div class="blog-card-body">
-            <div class="blog-meta"><span class="blog-tag-pill">Cabinets</span><span class="blog-date">Mar 22, 2026</span></div>
-            <h3>Painted vs. Stained Cabinets: Which Is Right for Your Kitchen?</h3>
-            <p>A side-by-side look at durability, maintenance, cost, and resale value to help you decide what's best for your home.</p>
-            <a href="#" class="link-arrow">Read More</a>
-          </div>
-        </article>
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Pricing</span><span class="dot">&middot;</span><span>April 2026</span></div><h3>How Much Does Exterior Painting Cost in Toronto?</h3><p>Exterior painting in Toronto is different from anywhere else. The climate here is brutal on paint, and pricing reflects that.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
 
-        <article class="blog-card">
-          <div class="blog-card-img"><div class="blog-img-placeholder sm"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div></div>
-          <div class="blog-card-body">
-            <div class="blog-meta"><span class="blog-tag-pill">Project Story</span><span class="blog-date">Mar 5, 2026</span></div>
-            <h3>Before &amp; After: A 1920s Victorian in Evanston</h3>
-            <p>A 100-year-old home stripped back, repaired, and repainted over two weeks. Here's what we found — and fixed — along the way.</p>
-            <a href="#" class="link-arrow">Read More</a>
-          </div>
-        </article>
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Pricing</span><span class="dot">&middot;</span><span>March 2026</span></div><h3>How Much Does Cabinet Painting Cost in Toronto?</h3><p>Cabinet painting has become one of our most requested services. Here's what it actually costs and why the range is so wide.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
 
-        <article class="blog-card">
-          <div class="blog-card-img"><div class="blog-img-placeholder sm"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div></div>
-          <div class="blog-card-body">
-            <div class="blog-meta"><span class="blog-tag-pill">Color Tips</span><span class="blog-date">Feb 18, 2026</span></div>
-            <h3>How to Choose a Paint Color Without Regretting It</h3>
-            <p>Why paint chips lie, how light changes everything, and the simple testing process our team recommends before you commit.</p>
-            <a href="#" class="link-arrow">Read More</a>
-          </div>
-        </article>
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Advice</span><span class="dot">&middot;</span><span>March 2026</span></div><h3>Cabinet Painting vs Cabinet Replacement: Which Is Better?</h3><p>I've seen both sides of this decision hundreds of times. Here's my honest take as someone who paints cabinets for a living.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
 
-        <article class="blog-card">
-          <div class="blog-card-img"><div class="blog-img-placeholder sm"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div></div>
-          <div class="blog-card-body">
-            <div class="blog-meta"><span class="blog-tag-pill">Commercial</span><span class="blog-date">Jan 30, 2026</span></div>
-            <h3>How We Repainted a 12-Story Office Building Over a Weekend</h3>
-            <p>Night crews, phased floors, and zero downtime for tenants. A behind-the-scenes look at a large commercial project.</p>
-            <a href="#" class="link-arrow">Read More</a>
-          </div>
-        </article>
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Tips</span><span class="dot">&middot;</span><span>February 2026</span></div><h3>When Is the Best Time of Year to Paint Your House Exterior?</h3><p>In Toronto, timing your exterior paint job is actually important. The wrong season can mean peeling paint within a year.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Tips</span><span class="dot">&middot;</span><span>February 2026</span></div><h3>How to Prepare Your Home Before Painters Arrive</h3><p>A little prep on your end goes a long way. Here's exactly what to do — and what you don't need to worry about.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Advice</span><span class="dot">&middot;</span><span>January 2026</span></div><h3>What to Ask Before Hiring a Painting Contractor</h3><p>I'm going to tell you what questions actually matter — including a few that most homeowners never think to ask.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Tips</span><span class="dot">&middot;</span><span>January 2026</span></div><h3>How Long Does It Take to Paint a House?</h3><p>Real timelines based on real jobs — not optimistic estimates designed to win your business.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Maintenance</span><span class="dot">&middot;</span><span>December 2024</span></div><h3>How Often Should You Repaint Your Home Interior?</h3><p>There's no single answer, but there are signs your interior is overdue — and I see them on almost every job I quote.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Maintenance</span><span class="dot">&middot;</span><span>December 2024</span></div><h3>How Often Should You Repaint Your Home Exterior?</h3><p>In Toronto's climate, exterior paint takes a serious beating. Here's the real timeline and what makes the difference.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Inspiration</span><span class="dot">&middot;</span><span>November 2024</span></div><h3>Best Paint Colors for a Modern Home</h3><p>I walk through a lot of homes. Here are the colours I see working consistently well in modern Toronto interiors.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Inspiration</span><span class="dot">&middot;</span><span>November 2024</span></div><h3>Best Paint Colors to Make a Small Room Look Bigger</h3><p>Paint can genuinely change how a room feels. Here's what actually works — beyond just "paint it white."</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Tips</span><span class="dot">&middot;</span><span>October 2024</span></div><h3>Matte vs Eggshell vs Satin: Which Paint Finish Should You Choose?</h3><p>The finish you choose matters more than most people realize. I'll walk you through where each one actually belongs.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Tips</span><span class="dot">&middot;</span><span>October 2024</span></div><h3>Interior Painting Checklist for Homeowners</h3><p>Whether you're hiring professionals or doing it yourself, this checklist covers everything you need to think about before and during an interior paint job.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Tips</span><span class="dot">&middot;</span><span>September 2024</span></div><h3>Exterior Painting Checklist for Homeowners</h3><p>A proper exterior paint job requires more preparation than most people expect. Here's what should happen before and during the job.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Advice</span><span class="dot">&middot;</span><span>September 2024</span></div><h3>Common Painting Mistakes Homeowners Make</h3><p>I've been called in to fix a lot of DIY paint jobs over the years. These are the mistakes I see over and over again.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Advice</span><span class="dot">&middot;</span><span>August 2024</span></div><h3>Why Professional Painting Looks Better Than DIY</h3><p>I'm not writing this to sell you on hiring us. I'm writing it because after years of doing this, I can explain exactly what makes the difference.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Maintenance</span><span class="dot">&middot;</span><span>August 2024</span></div><h3>Signs Your Home Needs a Fresh Paint Job</h3><p>Most people wait too long. Here are the signs I look for when I walk through a home that tells me it's overdue.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Advice</span><span class="dot">&middot;</span><span>July 2024</span></div><h3>Is It Worth Painting Your Home Before Selling?</h3><p>I've painted a lot of homes before they hit the market. Here's my honest take on whether it's worth the investment.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Tips</span><span class="dot">&middot;</span><span>July 2024</span></div><h3>How Weather Affects Exterior Painting in Ontario</h3><p>Ontario weather is genuinely challenging for exterior painting. Here's how we navigate it and what homeowners need to know.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Cabinet Painting</span><span class="dot">&middot;</span><span>June 2024</span></div><h3>What Is Spray Finish for Kitchen Cabinets?</h3><p>Spray finishing is one of the best things that happened to kitchen cabinet painting. Here's what it is, why it matters, and what to expect.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Cabinet Painting</span><span class="dot">&middot;</span><span>May 2024</span></div><h3>Can You Paint Laminate Cabinets?</h3><p>The short answer is yes — with the right preparation. The longer answer is that laminate cabinets require a different approach than wood.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Cabinet Painting</span><span class="dot">&middot;</span><span>May 2024</span></div><h3>How Long Does Cabinet Painting Last?</h3><p>This is probably the most common question I get after completing a cabinet job. Here's the honest answer.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
+        <article class="blog-card"><div class="blog-card-body"><div class="blog-card-meta"><span>Commercial</span><span class="dot">&middot;</span><span>April 2024</span></div><h3>Commercial Painting Cost Guide for Businesses</h3><p>Commercial painting pricing is different from residential. Here's what affects the cost and what businesses should budget.</p><a href="#" class="blog-read-more">READ MORE &rarr;</a></div></article>
+
       </div>
-
     </div>
   </section>
 
@@ -4570,11 +4595,11 @@ section { padding: 100px 32px; }
       <div class="cta-inner">
         <div>
           <h2>Have a Project in Mind?</h2>
-          <p>Reading is great, but a free estimate is better. Let's talk about your space.</p>
+          <p>Reading is great, but a free estimate is better. We respond within 12 hours.</p>
         </div>
         <div class="cta-actions">
-          <a href="tel:+15550001234" class="btn btn-dark">Call (555) 000-1234</a>
-          <a href="mailto:hello@cornerstonepainting.com" class="btn btn-outline">Send an Email</a>
+          <a href="tel:+14372423829" class="btn btn-dark">Call 437-242-3829</a>
+          <a href="#page-index" class="btn btn-outline-white">Request a Quote</a>
         </div>
       </div>
     </div>
@@ -4583,10 +4608,7 @@ section { padding: 100px 32px; }
   <footer class="site-footer">
     <div class="site-footer-inner">
       <div class="footer-brand">
-        <div class="footer-brand-name">
-          <span class="footer-brand-main">CORNERSTONE</span>
-          <span class="footer-brand-sub">PAINTING</span>
-        </div>
+        <div class="footer-brand-name"><span class="footer-brand-main">CORNERSTONE</span><span class="footer-brand-sub">PAINTING</span></div>
         <p class="footer-tagline">Painters you can trust in Toronto.<br>Serving the GTA since 2009.</p>
         <div class="footer-socials">
           <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
@@ -4594,60 +4616,12 @@ section { padding: 100px 32px; }
           <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.28 8.28 0 0 0 4.84 1.54V6.79a4.85 4.85 0 0 1-1.07-.1z"/></svg></a>
         </div>
       </div>
-      <div class="footer-col">
-        <h5 class="footer-col-head">Services</h5>
-        <ul>
-          <li><a href="#page-services">Interior Painting</a></li>
-          <li><a href="#page-services">Exterior Painting</a></li>
-          <li><a href="#page-services">Cabinet Painting</a></li>
-          <li><a href="#page-services">Expert Spray Finishes</a></li>
-          <li><a href="#page-services">Commercial Painting</a></li>
-          <li><a href="#page-services">Specialty Services</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h5 class="footer-col-head">Company</h5>
-        <ul>
-          <li><a href="#page-about">About</a></li>
-          <li><a href="#page-gallery">Gallery</a></li>
-          <li><a href="#page-index">Reviews</a></li>
-          <li><a href="#page-blog">Blog</a></li>
-          <li><a href="#page-areas">Areas Served</a></li>
-          <li><a href="#page-services">Process</a></li>
-        </ul>
-      </div>
-      <div class="footer-col footer-col-contact">
-        <h5 class="footer-col-head">Contact</h5>
-        <a href="tel:+14372423829" class="footer-phone">437-242-3829</a>
-        <ul class="footer-areas">
-          <li>Toronto, ON</li>
-          <li>Richmond Hill</li>
-          <li>Vaughan</li>
-          <li>Woodbridge</li>
-          <li>King City</li>
-        </ul>
-      </div>
+      <div class="footer-col"><h5 class="footer-col-head">Services</h5><ul><li><a href="#page-services">Interior Painting</a></li><li><a href="#page-services">Exterior Painting</a></li><li><a href="#page-services">Cabinet Painting</a></li><li><a href="#page-services">Commercial Painting</a></li></ul></div>
+      <div class="footer-col"><h5 class="footer-col-head">Company</h5><ul><li><a href="#page-about">About</a></li><li><a href="#page-gallery">Gallery</a></li><li><a href="#page-areas">Areas Served</a></li><li><a href="#page-blog">Blog</a></li></ul></div>
+      <div class="footer-col footer-col-contact"><h5 class="footer-col-head">Contact</h5><a href="tel:+14372423829" class="footer-phone">437-242-3829</a><ul class="footer-areas"><li>Toronto, ON</li><li>Richmond Hill</li><li>Vaughan</li><li>Woodbridge</li></ul></div>
     </div>
-    <div class="footer-bottom">
-      <div class="footer-bottom-inner">
-        <span>© 2026 Cornerstone Painting. All rights reserved.</span>
-        <span>Toronto &amp; GTA Professional Painters</span>
-      </div>
-    </div>
+    <div class="footer-bottom"><div class="footer-bottom-inner"><span>&#169; 2026 Cornerstone Painting. All rights reserved.</span><span>Toronto &amp; GTA Professional Painters</span></div></div>
   </footer>
 </div>
-<script>
-(function(){
-  function showPage(hash){
-    var id=(hash||'#page-index').replace('#','');
-    document.querySelectorAll('.page-section').forEach(function(s){s.style.display='none';});
-    var t=document.getElementById(id);
-    if(t){t.style.display='block';window.scrollTo(0,0);}
-    else{var i=document.getElementById('page-index');if(i)i.style.display='block';}
-  }
-  showPage(window.location.hash);
-  window.addEventListener('hashchange',function(){showPage(window.location.hash);});
-})();
-</script>
 </body>
 </html>
