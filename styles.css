@@ -1112,6 +1112,210 @@ section { padding: 100px 32px; }
   max-width: 620px;
 }
 
+/* ── Quote / Contact Section ── */
+.quote-section {
+  background: #0d1117;
+  padding: 100px 32px;
+}
+
+.quote-section-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.quote-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--accent);
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.quote-label-line {
+  display: block;
+  width: 28px;
+  height: 1.5px;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.quote-main-headline {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.2rem, 3.2vw, 3rem);
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 20px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.quote-body {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.75;
+  margin-bottom: 36px;
+}
+
+.accent-em {
+  color: var(--accent);
+  font-style: normal;
+  font-weight: 500;
+}
+
+.quote-perks {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.quote-perks li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.4;
+}
+
+.perk-check {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(196,96,42,0.2);
+  border: 1px solid rgba(196,96,42,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.quote-form-header {
+  margin-bottom: 20px;
+}
+
+.quote-form-header h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.quote-form-header p {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.5);
+}
+
+.quote-form-header strong { color: rgba(255,255,255,0.85); font-weight: 600; }
+
+.quote-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 32px;
+}
+
+.quote-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.form-group label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--dark);
+  letter-spacing: 0.02em;
+}
+
+.form-group input,
+.form-group textarea,
+.form-select-wrap select {
+  border: 1px solid rgba(42,38,34,0.18);
+  border-radius: 4px;
+  padding: 11px 14px;
+  font-size: 0.88rem;
+  color: var(--text);
+  background: #fff;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-select-wrap select:focus { border-color: var(--accent); }
+
+.form-group textarea { resize: vertical; min-height: 104px; }
+
+.form-select-wrap { position: relative; }
+
+.form-select-wrap::after {
+  content: '';
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0; height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid var(--muted);
+  pointer-events: none;
+}
+
+.form-select-wrap select { appearance: none; -webkit-appearance: none; cursor: pointer; }
+
+.btn-submit-quote {
+  width: 100%;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 17px;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.btn-submit-quote:hover { background: var(--accent-d); }
+
+.form-note {
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-align: center;
+  margin: 0;
+}
+
+.form-note strong { color: var(--dark); }
+
 /* ── CTA Band ── */
 .cta-band { background: var(--accent); padding: 80px 32px; }
 
