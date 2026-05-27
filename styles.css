@@ -65,37 +65,14 @@ nav {
 .logo {
   display: flex;
   align-items: center;
-  gap: 10px;
   text-decoration: none;
   flex-shrink: 0;
 }
 
-.logo-icon {
-  width: 46px;
-  height: 46px;
+.logo-img {
+  height: 54px;
+  width: auto;
   flex-shrink: 0;
-}
-
-.logo-text { line-height: 1; }
-
-.logo-name {
-  display: block;
-  font-family: 'Inter', system-ui, sans-serif;
-  font-size: 0.9rem;
-  font-weight: 800;
-  color: var(--white);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.logo-sub {
-  display: block;
-  font-size: 0.6rem;
-  font-weight: 500;
-  color: rgba(255,255,255,0.45);
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  margin-top: 1px;
 }
 
 /* Nav links — centered */
@@ -683,25 +660,17 @@ footer { background: var(--dark); padding: 48px 32px; }
 .footer-logo {
   display: flex;
   align-items: center;
-  gap: 10px;
   text-decoration: none;
 }
 
-.footer-logo-name {
-  font-size: 0.85rem;
-  font-weight: 800;
-  color: var(--white);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+.footer-logo-img {
+  height: 50px;
+  width: auto;
+  opacity: 0.85;
+  transition: opacity 0.2s;
 }
 
-.footer-logo-sub {
-  font-size: 0.55rem;
-  color: rgba(255,255,255,0.35);
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  display: block;
-}
+.footer-logo:hover .footer-logo-img { opacity: 1; }
 
 .footer-links {
   display: flex;
