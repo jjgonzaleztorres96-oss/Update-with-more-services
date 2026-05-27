@@ -1770,6 +1770,92 @@ section { padding: 100px 32px; }
   margin: 0;
 }
 
+/* Specialty Services section */
+.svc-specialty {
+  background: var(--linen);
+  padding: 100px 64px;
+}
+
+.svc-specialty-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+}
+
+.svc-specialty-header { margin-bottom: 56px; }
+
+.svc-specialty-sub {
+  font-size: 0.95rem;
+  color: var(--muted);
+  line-height: 1.75;
+  max-width: 540px;
+  margin-top: 16px;
+}
+
+.svc-spec-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.svc-spec-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 36px 40px 40px;
+}
+
+.svc-spec-icon {
+  width: 44px;
+  height: 44px;
+  background: rgba(196, 96, 42, 0.1);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+
+.svc-spec-icon svg { width: 20px; height: 20px; }
+
+.svc-spec-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.svc-spec-card p:last-child {
+  font-size: 0.93rem;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.svc-specialty-cta {
+  text-align: center;
+  margin-top: 56px;
+}
+
+.btn-spec-cta {
+  display: inline-block;
+  border: 1.5px solid var(--dark);
+  color: var(--dark);
+  text-decoration: none;
+  padding: 18px 40px;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-spec-cta:hover {
+  background: var(--dark);
+  color: #fff;
+}
+
 /* ── Page hero (inner pages) ── */
 .page-hero {
   background: var(--dark);
@@ -2953,6 +3039,60 @@ section { padding: 100px 32px; }
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specialty Services -->
+  <section class="svc-specialty">
+    <div class="svc-specialty-inner">
+      <div class="svc-specialty-header">
+        <div class="svc-detail-label">
+          <span class="svc-label-line"></span>
+          <span>MORE SERVICES</span>
+        </div>
+        <h2>Specialty Services</h2>
+        <p class="svc-specialty-sub">Beyond painting, we handle the prep and finishing work that most painters subcontract or skip. One crew, one invoice, no coordination headaches.</p>
+      </div>
+
+      <div class="svc-spec-grid">
+
+        <div class="svc-spec-card">
+          <div class="svc-spec-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          </div>
+          <p class="svc-spec-label">Drywall Repairs</p>
+          <p>Holes, cracks, water stains, and damaged corners — patched, sanded, and primed before we paint. The repair becomes invisible. We handle everything from small nail pops to large section replacements.</p>
+        </div>
+
+        <div class="svc-spec-card">
+          <div class="svc-spec-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          </div>
+          <p class="svc-spec-label">Popcorn Ceiling Removal</p>
+          <p>Textured ceilings scraped clean, skimmed smooth, and painted — leaving a flat, modern finish. We contain the mess completely. Most rooms are done in a single day with minimal disruption.</p>
+        </div>
+
+        <div class="svc-spec-card">
+          <div class="svc-spec-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="2" x2="22" y2="6"/><path d="M7.5 20.5 19 9l-4-4L3.5 16.5 2 22z"/></svg>
+          </div>
+          <p class="svc-spec-label">Taping &amp; Painting</p>
+          <p>New drywall installations need taping, mudding, and sanding before paint can go on. We do the full sequence in-house — no waiting on a separate taper. Seams disappear completely under the final coat.</p>
+        </div>
+
+        <div class="svc-spec-card">
+          <div class="svc-spec-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <p class="svc-spec-label">Staining</p>
+          <p>Decks, fences, hardwood floors, and interior wood features — properly sanded, cleaned, and stained to bring out the natural grain. Solid stains, semi-transparent, and clear-coat finishes all available.</p>
+        </div>
+
+      </div>
+
+      <div class="svc-specialty-cta">
+        <a href="#page-index" class="btn-spec-cta">GET A FREE ESTIMATE FOR ANY SERVICE &nbsp;→</a>
       </div>
     </div>
   </section>
