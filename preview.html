@@ -758,40 +758,166 @@ section { padding: 100px 32px; }
 
 .check-mark { color: var(--accent); font-size: 0.9rem; }
 
-/* ── Testimonials ── */
-.testimonial-section { background: var(--linen); }
-
-.testimonial-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  margin-top: 52px;
+/* ── Reviews Carousel ── */
+.reviews-section {
+  background: var(--linen);
+  padding: 96px 0 80px;
+  overflow: hidden;
 }
 
-.testimonial-card {
-  background: var(--white);
-  border: 1px solid var(--linen-2);
-  border-radius: 8px;
-  padding: 32px 28px;
+.reviews-header {
+  text-align: center;
+  padding: 0 32px;
+  margin-bottom: 56px;
 }
 
-.stars { color: var(--accent); font-size: 0.85rem; letter-spacing: 2px; margin-bottom: 16px; }
-
-.testimonial-card blockquote {
-  font-size: 0.9rem;
-  color: var(--text);
-  line-height: 1.75;
+.reviews-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
   margin-bottom: 20px;
+}
+
+.rl-line {
+  width: 28px;
+  height: 1px;
+  background: var(--accent);
+  display: inline-block;
+}
+
+.reviews-headline {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+
+.reviews-headline em { font-style: italic; color: var(--accent); }
+
+.reviews-rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.reviews-stars { color: var(--accent); letter-spacing: 3px; }
+
+.reviews-carousel { width: 100%; overflow: hidden; margin-bottom: 52px; }
+
+.reviews-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  padding: 12px 20px;
+  animation: scroll-reviews 40s linear infinite;
+}
+
+.reviews-track:hover { animation-play-state: paused; }
+
+@keyframes scroll-reviews {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.review-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 32px 28px 28px;
+  width: 330px;
+  flex-shrink: 0;
+  position: relative;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+}
+
+.review-quote {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-size: 3rem;
+  color: rgba(196,96,42,0.15);
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+.review-stars {
+  color: var(--accent);
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.review-card blockquote {
+  font-size: 0.875rem;
+  color: var(--text);
+  line-height: 1.72;
+  margin-bottom: 24px;
   font-style: italic;
 }
 
-.testimonial-author {
-  font-size: 0.75rem;
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.review-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(196,96,42,0.1);
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.review-author strong {
+  display: block;
+  font-size: 0.875rem;
   font-weight: 700;
   color: var(--dark);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  margin-bottom: 2px;
 }
+
+.review-author span {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.reviews-footer { text-align: center; }
+
+.btn-google-reviews {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dark);
+  text-decoration: none;
+  border: 1.5px solid var(--linen-2);
+  border-radius: 6px;
+  padding: 14px 28px;
+  transition: border-color 0.2s;
+}
+
+.btn-google-reviews:hover { border-color: var(--dark); }
 
 /* ── CTA Band ── */
 .cta-band { background: var(--accent); padding: 80px 32px; }
@@ -1390,15 +1516,146 @@ body:has(#page-blog:target) #page-home{display:none}
   </div>
 
   <!-- Reviews -->
-  <section class="testimonial-section" id="reviews">
-    <div class="section-inner">
-      <p class="section-label">Client Reviews</p>
-      <h2>What Our Clients Say</h2>
-      <div class="testimonial-grid">
-        <div class="testimonial-card"><div class="stars">★★★★★</div><blockquote>"Cornerstone transformed our living room and kitchen in two days. The prep work alone showed they take quality seriously. Already booked them for the exterior."</blockquote><p class="testimonial-author">Sarah M. — Homeowner</p></div>
-        <div class="testimonial-card"><div class="stars">★★★★★</div><blockquote>"Professional from estimate to final walkthrough. They patched cracks I'd forgotten about, matched the existing trim color perfectly, and left the place spotless."</blockquote><p class="testimonial-author">David R. — Property Manager</p></div>
-        <div class="testimonial-card"><div class="stars">★★★★★</div><blockquote>"We hired Cornerstone for our office remodel. Night shifts, no mess, on schedule. Our team came back Monday to a completely refreshed space. Exceptional work."</blockquote><p class="testimonial-author">Linda K. — Office Director</p></div>
+  <section class="reviews-section" id="reviews">
+    <div class="reviews-header">
+      <div class="reviews-label">
+        <span class="rl-line"></span>
+        <span>CLIENT REVIEWS</span>
+        <span class="rl-line"></span>
       </div>
+      <h2 class="reviews-headline">Trusted by homeowners <em>across the GTA.</em></h2>
+      <p class="reviews-rating"><span class="reviews-stars">★★★★★</span>&nbsp; 5.0 &nbsp;·&nbsp; Google Reviews</p>
+    </div>
+
+    <div class="reviews-carousel">
+      <div class="reviews-track">
+
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"Work was done and very professional. The space was painted beautifully with great attention to detail. Clean, reliable — highly recommend."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">AM</div>
+            <div><strong>A. Muntyan</strong><span>Interior Painting · Toronto, ON</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"Very professional and easy to work with. The quality of the painting exceeded my expectations and everything was left clean and organized. You can tell they take pride in their work. I would definitely use them again."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">GH</div>
+            <div><strong>Gabor Horvàth</strong><span>Interior Painting · Toronto, ON</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"This guy works an awesome job, reliable, trustworthy, and a professional painter. Absolutely I can recommend him."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">RC</div>
+            <div><strong>Romer Canlas</strong><span>Exterior Painting · Toronto, ON</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"The team was great! They did a great job re-painting our family home. The whole team was so attentive and detailed, fast and great with communication. Highly recommend."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">BC</div>
+            <div><strong>Briia Comilang</strong><span>Exterior &amp; Interior · Toronto, ON</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"I hired them for our doors and trim. Very happy with the professional results. The lines are clean and crisp — highly recommend for any painting job."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">OO</div>
+            <div><strong>Oleg Ostapchuk</strong><span>Interior · Toronto, ON</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"Amazing work on our kitchen cabinets. The finish looks factory-new. On time, spotless clean-up, and exactly what we asked for. Will hire again."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">MS</div>
+            <div><strong>Maria Santos</strong><span>Cabinet Refinishing · Vaughan, ON</span></div>
+          </div>
+        </div>
+
+        <!-- Duplicate set for seamless loop -->
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"Work was done and very professional. The space was painted beautifully with great attention to detail. Clean, reliable — highly recommend."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">AM</div>
+            <div><strong>A. Muntyan</strong><span>Interior Painting · Toronto, ON</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"Very professional and easy to work with. The quality of the painting exceeded my expectations and everything was left clean and organized. You can tell they take pride in their work. I would definitely use them again."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">GH</div>
+            <div><strong>Gabor Horvàth</strong><span>Interior Painting · Toronto, ON</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"This guy works an awesome job, reliable, trustworthy, and a professional painter. Absolutely I can recommend him."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">RC</div>
+            <div><strong>Romer Canlas</strong><span>Exterior Painting · Toronto, ON</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"The team was great! They did a great job re-painting our family home. The whole team was so attentive and detailed, fast and great with communication. Highly recommend."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">BC</div>
+            <div><strong>Briia Comilang</strong><span>Exterior &amp; Interior · Toronto, ON</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"I hired them for our doors and trim. Very happy with the professional results. The lines are clean and crisp — highly recommend for any painting job."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">OO</div>
+            <div><strong>Oleg Ostapchuk</strong><span>Interior · Toronto, ON</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote">&ldquo;</span>
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"Amazing work on our kitchen cabinets. The finish looks factory-new. On time, spotless clean-up, and exactly what we asked for. Will hire again."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">MS</div>
+            <div><strong>Maria Santos</strong><span>Cabinet Refinishing · Vaughan, ON</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="reviews-footer">
+      <a href="#" class="btn-google-reviews">READ ALL REVIEWS ON GOOGLE &nbsp;→</a>
     </div>
   </section>
 
