@@ -6,7 +6,7 @@
   <title>Services — BrightCoat Painters</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -18,7 +18,7 @@
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html" class="active">Services</a></li>
-        <li><a href="index.html#why">About</a></li>
+        <li><a href="index.html#about">About</a></li>
         <li><a href="index.html#contact" class="nav-cta">Get a Quote</a></li>
       </ul>
     </div>
@@ -28,23 +28,20 @@
   <div class="page-hero">
     <div class="page-hero-inner">
       <p class="section-label">Our Services</p>
-      <h1>Every Surface, Done Right</h1>
-      <p class="section-sub" style="margin: 0 auto;">
-        Whether you're refreshing a single room or repainting your entire exterior,
-        we bring the same care and craftsmanship to every project.
-      </p>
+      <h1>Every Surface,<br><em>Done Right</em></h1>
+      <p class="section-sub">Whether you're refreshing a single room or repainting your entire exterior, we bring the same care and craftsmanship to every project.</p>
     </div>
   </div>
 
   <!-- Full Services -->
-  <section id="all-services">
+  <section class="services-full" id="all-services">
     <div class="section-inner">
       <div class="services-full-grid">
 
-        <div class="service-full-card">
-          <div class="card-icon">🏠</div>
+        <div class="service-full-card" id="interior">
+          <p class="card-num">01</p>
           <h3>Interior Painting</h3>
-          <p>We handle walls, ceilings, trim, doors, and cabinets with careful masking and clean-up so you're not left doing any extra work.</p>
+          <p>We handle walls, ceilings, trim, doors, and cabinets with careful masking and thorough clean-up — so you're not left doing any extra work when we leave.</p>
           <ul class="service-features">
             <li>Living rooms, bedrooms &amp; hallways</li>
             <li>Kitchen &amp; bathroom walls</li>
@@ -54,10 +51,10 @@
           </ul>
         </div>
 
-        <div class="service-full-card">
-          <div class="card-icon">🏡</div>
+        <div class="service-full-card" id="exterior">
+          <p class="card-num">02</p>
           <h3>Exterior Painting</h3>
-          <p>Protect and beautify your home's exterior with coatings built to handle the weather year after year.</p>
+          <p>Protect and beautify your home's exterior with coatings built to handle the weather year after year. Power washing and full prep included.</p>
           <ul class="service-features">
             <li>Full house siding &amp; facades</li>
             <li>Trim, shutters &amp; soffits</li>
@@ -67,10 +64,10 @@
           </ul>
         </div>
 
-        <div class="service-full-card">
-          <div class="card-icon">🏢</div>
+        <div class="service-full-card" id="commercial">
+          <p class="card-num">03</p>
           <h3>Commercial Painting</h3>
-          <p>Professional results for offices, retail spaces, restaurants, and multi-unit properties. We schedule around you.</p>
+          <p>Professional results for offices, retail spaces, restaurants, and multi-unit properties. We schedule around you — nights, weekends, or phased.</p>
           <ul class="service-features">
             <li>Office &amp; retail interiors</li>
             <li>Apartment &amp; condo buildings</li>
@@ -81,9 +78,9 @@
         </div>
 
         <div class="service-full-card">
-          <div class="card-icon">🖌️</div>
+          <p class="card-num">04</p>
           <h3>Cabinet &amp; Trim Refinishing</h3>
-          <p>Give your kitchen or bathroom a fresh look without the cost of a full renovation. We spray cabinets to a factory-smooth finish.</p>
+          <p>Give your kitchen or bathroom a premium refresh without the cost of a full renovation. We spray to a factory-smooth finish that holds up to daily use.</p>
           <ul class="service-features">
             <li>Kitchen cabinet repainting</li>
             <li>Bathroom vanity refinishing</li>
@@ -94,9 +91,9 @@
         </div>
 
         <div class="service-full-card">
-          <div class="card-icon">🪣</div>
+          <p class="card-num">05</p>
           <h3>Deck &amp; Fence Staining</h3>
-          <p>Preserve and protect your outdoor wood surfaces with penetrating stains and sealers that fight UV, moisture, and mildew.</p>
+          <p>Preserve and protect your outdoor wood surfaces with penetrating stains and sealers that fight UV, moisture, and mildew over the long haul.</p>
           <ul class="service-features">
             <li>Solid &amp; semi-transparent stains</li>
             <li>Deck sealing &amp; waterproofing</li>
@@ -107,9 +104,9 @@
         </div>
 
         <div class="service-full-card">
-          <div class="card-icon">✨</div>
+          <p class="card-num">06</p>
           <h3>Drywall Repair &amp; Prep</h3>
-          <p>Cracks, holes, and water damage repaired before we paint so the final surface looks flawless — not just covered up.</p>
+          <p>Cracks, holes, and water damage properly repaired before we paint — so the final surface is genuinely flawless, not just covered up.</p>
           <ul class="service-features">
             <li>Hole &amp; crack patching</li>
             <li>Skim coating &amp; smoothing</li>
@@ -124,31 +121,34 @@
   </section>
 
   <!-- Process -->
-  <section class="process">
+  <section class="process-section">
     <div class="section-inner">
-      <p class="section-label">How It Works</p>
-      <h2>Simple, Stress-Free from Start to Finish</h2>
+      <div class="process-header">
+        <p class="section-label">How It Works</p>
+        <h2>Simple from Start to Finish</h2>
+        <p class="section-sub">Four clear steps. No surprises, no hidden costs, no mess left behind.</p>
+      </div>
 
       <div class="process-steps">
         <div class="process-step">
-          <div class="step-num">1</div>
+          <div class="step-num">01</div>
           <h4>Free Estimate</h4>
           <p>We visit your property, take measurements, and give you a written quote — usually within 24 hours.</p>
         </div>
         <div class="process-step">
-          <div class="step-num">2</div>
+          <div class="step-num">02</div>
           <h4>Color &amp; Prep</h4>
-          <p>Pick your colors with our help. We handle all the prep — patching, sanding, priming, and masking.</p>
+          <p>Pick your colors with our guidance. We handle all the prep — patching, sanding, priming, and masking.</p>
         </div>
         <div class="process-step">
-          <div class="step-num">3</div>
+          <div class="step-num">03</div>
           <h4>We Paint</h4>
-          <p>Our crew gets to work on time, keeps the site tidy, and applies every coat to spec.</p>
+          <p>Our crew arrives on time, keeps the site tidy, and applies every coat to spec using premium materials.</p>
         </div>
         <div class="process-step">
-          <div class="step-num">4</div>
+          <div class="step-num">04</div>
           <h4>Final Walkthrough</h4>
-          <p>We inspect the work with you. Any touch-ups are done before we consider the job complete.</p>
+          <p>We inspect the work with you. Any touch-ups are done on the spot before we consider the job complete.</p>
         </div>
       </div>
     </div>
@@ -156,12 +156,16 @@
 
   <!-- CTA -->
   <section class="cta-band" id="contact">
-    <div class="cta-inner">
-      <h2>Let's Talk About Your Project</h2>
-      <p>Get a free estimate with no pressure and no hidden fees. We're happy to answer questions before you decide.</p>
-      <div class="cta-actions">
-        <a href="tel:+15550001234" class="btn btn-primary">Call (555) 000-1234</a>
-        <a href="mailto:hello@brightcoat.com" class="btn btn-light">Send an Email</a>
+    <div class="section-inner">
+      <div class="cta-inner">
+        <div>
+          <h2>Let's Talk About Your Project</h2>
+          <p>Free estimate, no pressure, no hidden fees. We're happy to answer questions before you decide.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="tel:+15550001234" class="btn btn-dark">Call (555) 000-1234</a>
+          <a href="mailto:hello@brightcoat.com" class="btn btn-outline">Send an Email</a>
+        </div>
       </div>
     </div>
   </section>
@@ -170,7 +174,13 @@
   <footer>
     <div class="footer-inner">
       <a href="index.html" class="footer-logo">Bright<span>Coat</span></a>
-      <p class="footer-copy">© 2026 BrightCoat Painters. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© 2026 BrightCoat Painters</p>
     </div>
   </footer>
 

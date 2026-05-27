@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BrightCoat Painters — Professional Painting Services</title>
+  <title>BrightCoat Painters — Premium Painting Services</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -18,7 +18,7 @@
       <ul class="nav-links">
         <li><a href="index.html" class="active">Home</a></li>
         <li><a href="services.html">Services</a></li>
-        <li><a href="#why">About</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
       </ul>
     </div>
@@ -26,22 +26,28 @@
 
   <!-- Hero -->
   <section class="hero">
+    <div class="hero-bg-text">Paint</div>
     <div class="hero-inner">
+
       <div class="hero-content">
-        <div class="hero-tag">Licensed &amp; Insured Painters</div>
-        <h1>A Fresh Coat <em>Transforms</em> Everything</h1>
+        <div class="hero-eyebrow">
+          <span class="eyebrow-line"></span>
+          <span class="eyebrow-text">Licensed &amp; Insured — Est. 2012</span>
+        </div>
+        <h1>A Coat of Paint<br><em>Speaks</em> Volumes</h1>
         <p class="hero-sub">
-          Professional interior and exterior painting for homes and businesses.
-          Clean work, honest pricing, and results that last.
+          Precision interior and exterior painting for homes and businesses
+          that deserve to look their best. Every brush stroke, earned.
         </p>
         <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
-          <a href="services.html" class="btn btn-outline">See Our Services</a>
+          <a href="#contact" class="btn btn-primary">Request a Quote</a>
+          <a href="services.html" class="btn btn-outline-cream">View Services</a>
         </div>
-        <div class="hero-stat-row">
+        <div class="hero-divider"></div>
+        <div class="hero-stats">
           <div class="hero-stat">
             <strong>500+</strong>
-            <span>Projects Completed</span>
+            <span>Projects Done</span>
           </div>
           <div class="hero-stat">
             <strong>12 yr</strong>
@@ -49,112 +55,158 @@
           </div>
           <div class="hero-stat">
             <strong>4.9★</strong>
-            <span>Average Rating</span>
+            <span>Avg. Rating</span>
           </div>
         </div>
       </div>
 
       <div class="hero-visual">
-        <div class="hero-img-wrap">
-          <div class="hero-img-placeholder">
-            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-              <rect x="3" y="3" width="18" height="18" rx="2"/>
-              <circle cx="8.5" cy="8.5" r="1.5"/>
-              <polyline points="21 15 16 10 5 21"/>
-            </svg>
-            <span>Add your project photo here</span>
+        <div class="hero-img-primary">
+          <div class="img-placeholder-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>Main project photo</span>
           </div>
-          <div class="hero-badge">
-            <div class="badge-icon">✓</div>
-            <div class="badge-text">
-              <strong>Fully Insured</strong>
-              <span>Licensed in your state</span>
+        </div>
+        <div class="hero-img-row">
+          <div class="hero-img-sm">
+            <div class="img-placeholder-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </div>
+          </div>
+          <div class="hero-img-sm">
+            <div class="img-placeholder-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
             </div>
           </div>
         </div>
       </div>
+
     </div>
   </section>
 
+  <!-- Trust bar -->
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item"><span class="trust-dot"></span>Fully Licensed &amp; Insured</div>
+      <div class="trust-item"><span class="trust-dot"></span>Sherwin-Williams &amp; Benjamin Moore</div>
+      <div class="trust-item"><span class="trust-dot"></span>2-Year Workmanship Warranty</div>
+      <div class="trust-item"><span class="trust-dot"></span>Free Written Estimates</div>
+      <div class="trust-item"><span class="trust-dot"></span>Serving the Greater Metro Area</div>
+    </div>
+  </div>
+
   <!-- Services Preview -->
-  <section class="services-preview" id="services">
+  <section class="services-section" id="services">
     <div class="section-inner">
       <div class="services-header">
         <div>
           <p class="section-label">What We Do</p>
-          <h2>Services Built Around Your Home</h2>
-          <p class="section-sub">From single rooms to full exteriors, we bring precision and care to every job.</p>
+          <h2>Services Built for<br>Lasting Results</h2>
+          <p class="section-sub">From a single room refresh to a full exterior overhaul, we approach every project with the same careful hand.</p>
         </div>
-        <a href="services.html" class="btn btn-outline">View All Services</a>
+        <a href="services.html" class="link-arrow">All Services</a>
       </div>
 
       <div class="services-grid">
         <div class="service-card">
-          <div class="card-icon">🏠</div>
+          <p class="card-num">01</p>
           <h3>Interior Painting</h3>
-          <p>Walls, ceilings, trim, and cabinets — done right with clean prep and zero mess left behind.</p>
+          <p>Walls, ceilings, trim, and cabinets — done right with thorough prep and a clean finish every time.</p>
+          <a href="services.html#interior" class="service-link">Learn more</a>
         </div>
         <div class="service-card">
-          <div class="card-icon">🏡</div>
+          <p class="card-num">02</p>
           <h3>Exterior Painting</h3>
-          <p>Weather-resistant coatings that protect your home and boost curb appeal for years.</p>
+          <p>Weather-resistant coatings that protect your home and sharpen your curb appeal for years to come.</p>
+          <a href="services.html#exterior" class="service-link">Learn more</a>
         </div>
         <div class="service-card">
-          <div class="card-icon">🏢</div>
+          <p class="card-num">03</p>
           <h3>Commercial Painting</h3>
-          <p>Offices, retail, and multi-unit buildings. We work around your schedule to minimize downtime.</p>
+          <p>Offices, retail, and multi-unit buildings — completed on your schedule to minimise disruption.</p>
+          <a href="services.html#commercial" class="service-link">Learn more</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Why Us -->
-  <section class="why" id="why">
+  <section class="feature-section" id="about">
     <div class="section-inner">
-      <p class="section-label">Why BrightCoat</p>
-      <h2>We Show Up, Do the Work, and Stand Behind It</h2>
+      <div class="feature-inner">
+        <div>
+          <p class="section-label">Why BrightCoat</p>
+          <h2>We Show Up, Do the Work, and Stand Behind It</h2>
 
-      <div class="why-grid">
-        <div class="why-list">
-          <div class="why-item">
-            <div class="why-num">01</div>
-            <div>
-              <h4>Free, Detailed Estimates</h4>
-              <p>No surprise costs. We walk every job in person and give you a written quote before work begins.</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="feature-line"></div>
+              <div>
+                <h4>Free, Detailed Estimates</h4>
+                <p>We walk every job in person and deliver a written quote with no hidden costs — usually within 24 hours.</p>
+              </div>
             </div>
-          </div>
-          <div class="why-item">
-            <div class="why-num">02</div>
-            <div>
-              <h4>Thorough Surface Prep</h4>
-              <p>Patching, sanding, priming — we fix the small stuff so paint adheres perfectly and lasts longer.</p>
+            <div class="feature-item">
+              <div class="feature-line"></div>
+              <div>
+                <h4>Thorough Surface Preparation</h4>
+                <p>Patching, sanding, and priming done properly. Paint that's applied to well-prepped surfaces lasts years longer.</p>
+              </div>
             </div>
-          </div>
-          <div class="why-item">
-            <div class="why-num">03</div>
-            <div>
-              <h4>Premium Paints Only</h4>
-              <p>We use trusted brands like Sherwin-Williams and Benjamin Moore. Your call on finish and color.</p>
+            <div class="feature-item">
+              <div class="feature-line"></div>
+              <div>
+                <h4>Premium Paints Only</h4>
+                <p>Sherwin-Williams and Benjamin Moore exclusively. We never cut corners on the products that touch your home.</p>
+              </div>
             </div>
-          </div>
-          <div class="why-item">
-            <div class="why-num">04</div>
-            <div>
-              <h4>2-Year Workmanship Warranty</h4>
-              <p>If anything peels, cracks, or fades prematurely, we come back and fix it. No questions asked.</p>
+            <div class="feature-item">
+              <div class="feature-line"></div>
+              <div>
+                <h4>2-Year Workmanship Warranty</h4>
+                <p>If anything peels, cracks, or fades prematurely, we come back and make it right. No questions asked.</p>
+              </div>
             </div>
           </div>
         </div>
 
-        <div class="why-visual">
-          <div style="text-align:center; padding:24px; color: var(--gray-3);">
-            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-              <rect x="3" y="3" width="18" height="18" rx="2"/>
-              <circle cx="8.5" cy="8.5" r="1.5"/>
-              <polyline points="21 15 16 10 5 21"/>
-            </svg>
-            <p style="margin-top:12px; font-size:0.85rem;">Add a team or project photo</p>
+        <div class="feature-visual">
+          <div class="feature-img-main">
+            <div class="img-placeholder-icon">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              <span>Team or project photo</span>
+            </div>
           </div>
+          <div class="feature-badge">
+            <strong>500+</strong>
+            <span>Homes Painted</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonial-section">
+    <div class="section-inner">
+      <p class="section-label">Client Reviews</p>
+      <h2>What Our Clients Say</h2>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"BrightCoat transformed our living room and kitchen in two days. The prep work alone showed they take quality seriously. Already booked them for the exterior."</blockquote>
+          <p class="testimonial-author">Sarah M. — Homeowner</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Professional from estimate to final walkthrough. They patched cracks I'd forgotten about, matched the existing trim color perfectly, and left the place spotless."</blockquote>
+          <p class="testimonial-author">David R. — Property Manager</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"We hired BrightCoat for our office remodel. Night shifts, no mess, on schedule. Our team came back Monday to a completely refreshed space. Exceptional work."</blockquote>
+          <p class="testimonial-author">Linda K. — Office Director</p>
         </div>
       </div>
     </div>
@@ -162,12 +214,16 @@
 
   <!-- CTA -->
   <section class="cta-band" id="contact">
-    <div class="cta-inner">
-      <h2>Ready for a Transformation?</h2>
-      <p>Get a free, no-obligation estimate. We'll visit your property, measure up, and give you a clear price — usually within 24 hours.</p>
-      <div class="cta-actions">
-        <a href="tel:+15550001234" class="btn btn-primary">Call (555) 000-1234</a>
-        <a href="mailto:hello@brightcoat.com" class="btn btn-light">Send an Email</a>
+    <div class="section-inner">
+      <div class="cta-inner">
+        <div>
+          <h2>Ready to Transform Your Space?</h2>
+          <p>Get a free, no-obligation estimate. We'll visit your property and give you a clear, written quote — usually within 24 hours.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="tel:+15550001234" class="btn btn-dark">Call (555) 000-1234</a>
+          <a href="mailto:hello@brightcoat.com" class="btn btn-outline">Send an Email</a>
+        </div>
       </div>
     </div>
   </section>
@@ -176,7 +232,13 @@
   <footer>
     <div class="footer-inner">
       <a href="index.html" class="footer-logo">Bright<span>Coat</span></a>
-      <p class="footer-copy">© 2026 BrightCoat Painters. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© 2026 BrightCoat Painters</p>
     </div>
   </footer>
 
