@@ -5,8 +5,12 @@ const puppeteer = require('puppeteer');
   await page.setViewport({ width: 1400, height: 900 });
   await page.goto('file:///home/user/Website-corner/preview.html#page-services', { waitUntil: 'networkidle0' });
   await new Promise(r => setTimeout(r, 2000));
-  const el = await page.$('.svc-detail');
-  await el.screenshot({ path: '/tmp/svc-interior.png' });
+  // scroll to the detail section
+  await page.evaluate(() => {
+    document.querySelector('.svc-detail').scrollIntoView();
+  });
+  await new Promise(r => setTimeout(r, 500));
+  await page.screenshot({ path: '/tmp/svc-interior-full.png', fullPage: false });
   await browser.close();
   console.log('done');
 })();
