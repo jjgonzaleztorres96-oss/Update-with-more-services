@@ -6,7 +6,7 @@
   <title>Cornerstone Painting — Preview</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
 body { margin: 0; }
 .page { display: none; }
@@ -927,6 +927,209 @@ section { padding: 100px 32px; }
 
 .btn-google-reviews:hover { border-color: var(--dark); }
 
+/* ── How It Works ── */
+.how-section {
+  background: #0d1117;
+  padding: 80px 32px;
+}
+
+.how-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+}
+
+.how-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 36px;
+}
+
+.how-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--accent);
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.how-label-line {
+  display: block;
+  width: 28px;
+  height: 1.5px;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.how-headline {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.how-headline em {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.btn-how-quote {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  padding: 14px 28px;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: var(--radius);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.btn-how-quote:hover { background: var(--accent-d); }
+
+.how-divider {
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  margin-bottom: 48px;
+}
+
+.how-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+}
+
+.how-step {
+  padding: 0 32px 0 0;
+  border-right: 1px solid rgba(255,255,255,0.07);
+  padding-right: 32px;
+}
+
+.how-step:first-child { padding-left: 0; }
+
+.how-step:not(.how-step-active):not(:first-child) { padding-left: 28px; }
+
+.how-step-active {
+  background: rgba(196,96,42,0.12);
+  border: 1px solid rgba(196,96,42,0.28) !important;
+  border-radius: 6px;
+  padding: 28px 24px !important;
+  margin-left: 12px;
+}
+
+.how-step-num {
+  font-size: 0.68rem;
+  color: rgba(255,255,255,0.3);
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.how-step-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  margin-bottom: 22px;
+}
+
+.how-step h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.how-step-active h4 { color: var(--accent); }
+
+.how-step p {
+  font-size: 0.84rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ── FAQ ── */
+.faq-section {
+  background: var(--linen);
+  padding: 100px 32px;
+}
+
+.faq-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.faq-headline {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.4rem, 4vw, 3.8rem);
+  font-weight: 700;
+  color: var(--dark);
+  letter-spacing: -0.02em;
+  margin-bottom: 52px;
+  line-height: 1.05;
+}
+
+.faq-list {
+  border-top: 1px solid rgba(42,38,34,0.15);
+}
+
+.faq-item {
+  border-bottom: 1px solid rgba(42,38,34,0.15);
+  list-style: none;
+}
+
+.faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--dark);
+  list-style: none;
+  user-select: none;
+  gap: 24px;
+}
+
+.faq-item summary::-webkit-details-marker { display: none; }
+
+.faq-item summary::after {
+  content: '+';
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: var(--accent);
+  flex-shrink: 0;
+  line-height: 1;
+  transition: transform 0.25s ease;
+}
+
+.faq-item[open] summary::after {
+  content: '+';
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  padding: 0 0 24px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.75;
+  max-width: 620px;
+}
+
 /* ── CTA Band ── */
 .cta-band { background: var(--accent); padding: 80px 32px; }
 
@@ -1699,6 +1902,110 @@ footer { background: var(--dark); padding: 48px 32px; }
     </div>
   </section>
 
+  <!-- How It Works -->
+  <section class="how-section">
+    <div class="how-inner">
+
+      <div class="how-header">
+        <div class="how-header-left">
+          <div class="how-label">
+            <span class="how-label-line"></span>
+            <span>HOW IT WORKS</span>
+          </div>
+          <h2 class="how-headline">Five steps. <em>No surprises.</em></h2>
+        </div>
+        <a href="#contact" class="btn-how-quote">GET A FREE QUOTE &nbsp;→</a>
+      </div>
+
+      <div class="how-divider"></div>
+
+      <div class="how-steps">
+
+        <div class="how-step">
+          <p class="how-step-num">01</p>
+          <div class="how-step-dot"></div>
+          <h4>Free Quote Request</h4>
+          <p>Call, text, or fill out the form. We respond within 12 hours — usually faster.</p>
+        </div>
+
+        <div class="how-step">
+          <p class="how-step-num">02</p>
+          <div class="how-step-dot"></div>
+          <h4>On-Site Visit</h4>
+          <p>We come to you, assess the space, and answer every question in person. Free, no commitment.</p>
+        </div>
+
+        <div class="how-step">
+          <p class="how-step-num">03</p>
+          <div class="how-step-dot"></div>
+          <h4>Written Estimate</h4>
+          <p>Detailed written quote within 24h — exact scope, timeline, and price. Nothing hidden.</p>
+        </div>
+
+        <div class="how-step">
+          <p class="how-step-num">04</p>
+          <div class="how-step-dot"></div>
+          <h4>The Work</h4>
+          <p>Professional prep, careful execution, clean job site throughout. You're always informed.</p>
+        </div>
+
+        <div class="how-step how-step-active">
+          <p class="how-step-num">05</p>
+          <div class="how-step-dot"></div>
+          <h4>Final Walkthrough</h4>
+          <p>We walk every room with you. Touch-ups handled on the spot. Only done when you're satisfied.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="faq-inner">
+      <h2 class="faq-headline">Common questions.</h2>
+
+      <div class="faq-list">
+
+        <details class="faq-item">
+          <summary>How much does it cost to paint a room?</summary>
+          <div class="faq-answer">Room painting typically ranges from $300–$800 depending on size, ceiling height, and condition. We provide exact written quotes after a free on-site visit — no guesswork, no surprises at the end.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How long does a typical project take?</summary>
+          <div class="faq-answer">A single room takes 1–2 days. A full interior averages 3–5 days. Exterior projects typically run 3–7 days depending on size and prep work. We'll give you a clear timeline in your written estimate.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Do I need to move my furniture?</summary>
+          <div class="faq-answer">No. We move and protect all furniture as part of our prep process. Floors are covered, items are repositioned, and everything is put back when we're done. You just show up to a finished room.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>What type of paint do you use?</summary>
+          <div class="faq-answer">We use Sherwin-Williams and Benjamin Moore premium lines as our standard. We'll recommend the right sheen and formula for each surface — and you're welcome to specify a brand or product if you have a preference.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Are you insured?</summary>
+          <div class="faq-answer">Yes. We carry full general liability insurance and will provide the certificate before any work begins. You should never let a painter work in your home without one.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Do you guarantee your work?</summary>
+          <div class="faq-answer">All our work comes with a 2-year workmanship warranty. If anything isn't right — peeling, cracking, missed spots — we come back and make it right at no charge.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>What areas do you serve?</summary>
+          <div class="faq-answer">We serve the Greater Toronto Area including Richmond Hill, Vaughan, Thornhill, Woodbridge, King City, Markham, Aurora, and Newmarket. Not sure if we cover your area? Give us a call.</div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
   <!-- CTA -->
   <section class="cta-band" id="contact">
     <div class="section-inner">
@@ -2333,17 +2640,15 @@ footer { background: var(--dark); padding: 48px 32px; }
     </div>
   </footer>
 </div>
-<script>
-document.querySelectorAll('.filter-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
+<script>document.querySelectorAll(".filter-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
     const filter = btn.dataset.filter;
-    document.querySelectorAll('.gallery-card').forEach(card => {
-      card.style.display = (filter === 'all' || card.dataset.cat === filter) ? '' : 'none';
+    document.querySelectorAll(".gallery-card").forEach(card => {
+      card.style.display = (filter === "all" || card.dataset.cat === filter) ? "" : "none";
     });
   });
-});
-</script>
+});</script>
 </body>
 </html>
