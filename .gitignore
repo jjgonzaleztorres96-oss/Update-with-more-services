@@ -1,6 +1,7 @@
 node_modules/
+# Debug/preview screenshots
 *-check.png
 *-check-*.png
-gal-desk*.png
-gal-mob*.png
-gallery-final.png
+*-desk*.png
+*-mob*.png
+*-final.png
