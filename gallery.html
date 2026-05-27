@@ -197,6 +197,7 @@
   </footer>
 
   <script>
+    // ── Filter buttons ──
     document.querySelectorAll('.filter-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
@@ -211,6 +212,92 @@
         });
       });
     });
+
+    // ── Lightbox ──
+    (function () {
+      // Build overlay
+      var overlay = document.createElement('div');
+      overlay.className = 'lb-overlay';
+      overlay.innerHTML =
+        '<img class="lb-img" src="" alt="Project photo" />' +
+        '<button class="lb-close" aria-label="Close">&#x2715;</button>' +
+        '<button class="lb-arrow lb-prev" aria-label="Previous">&#8249;</button>' +
+        '<button class="lb-arrow lb-next" aria-label="Next">&#8250;</button>' +
+        '<span class="lb-counter"></span>';
+      document.body.appendChild(overlay);
+
+      var lbImg     = overlay.querySelector('.lb-img');
+      var lbCounter = overlay.querySelector('.lb-counter');
+      var current   = 0;
+      var photos    = [];
+
+      function getVisiblePhotos() {
+        return [...document.querySelectorAll('.gallery-card')].filter(function (c) {
+          var gcImg = c.querySelector('.gc-img');
+          return gcImg && gcImg.style.backgroundImage && c.style.display !== 'none';
+        });
+      }
+
+      function extractUrl(card) {
+        var bg = card.querySelector('.gc-img').style.backgroundImage;
+        return bg.replace(/^url\(['"]?/, '').replace(/['"]?\)$/, '');
+      }
+
+      function show(index) {
+        lbImg.style.opacity = '0';
+        setTimeout(function () {
+          lbImg.src = extractUrl(photos[index]);
+          lbImg.style.opacity = '1';
+          lbCounter.textContent = (index + 1) + ' / ' + photos.length;
+        }, 120);
+      }
+
+      function open(index) {
+        photos = getVisiblePhotos();
+        current = index;
+        overlay.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        show(current);
+      }
+
+      function close() {
+        overlay.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      function prev() { current = (current - 1 + photos.length) % photos.length; show(current); }
+      function next() { current = (current + 1) % photos.length; show(current); }
+
+      // Click each card to open
+      document.querySelectorAll('.gallery-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          var visible = getVisiblePhotos();
+          var idx = visible.indexOf(card);
+          if (idx !== -1) open(idx);
+        });
+      });
+
+      overlay.querySelector('.lb-close').addEventListener('click', close);
+      overlay.querySelector('.lb-prev').addEventListener('click', function (e) { e.stopPropagation(); prev(); });
+      overlay.querySelector('.lb-next').addEventListener('click', function (e) { e.stopPropagation(); next(); });
+      overlay.addEventListener('click', function (e) { if (e.target === overlay || e.target === lbImg) close(); });
+
+      // Keyboard
+      document.addEventListener('keydown', function (e) {
+        if (!overlay.classList.contains('open')) return;
+        if (e.key === 'Escape')      close();
+        if (e.key === 'ArrowLeft')   prev();
+        if (e.key === 'ArrowRight')  next();
+      });
+
+      // Touch swipe
+      var touchX = 0;
+      overlay.addEventListener('touchstart', function (e) { touchX = e.touches[0].clientX; }, { passive: true });
+      overlay.addEventListener('touchend', function (e) {
+        var diff = touchX - e.changedTouches[0].clientX;
+        if (Math.abs(diff) > 50) { diff > 0 ? next() : prev(); }
+      }, { passive: true });
+    })();
   </script>
 </body>
 </html>
