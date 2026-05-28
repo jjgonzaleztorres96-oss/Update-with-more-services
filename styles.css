@@ -294,23 +294,16 @@ nav {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: #2a2420;
+  background: #2a2420 url('hero-bg.webp') center center / cover no-repeat;
   z-index: 0;
-}
-
-.hero-bg-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
   opacity: 0.55;
 }
 
-/* Mobile shows portrait image, desktop shows landscape */
-.hero-bg-mobile { display: none; }
-.hero-bg-desktop { display: block; }
 @media (max-width: 960px) {
-  .hero-bg-mobile { display: block; }
-  .hero-bg-desktop { display: none; }
+  .hero-bg {
+    background-image: url('painter-phone.jpg');
+    background-position: center top;
+  }
 }
 
 /* Placeholder for when there's no real image */
