@@ -220,7 +220,7 @@ nav {
   .nav-phone, .nav-sep, .nav-socials, .nav-cta { display: none; }
   .hamburger { display: flex; }
   #menu-toggle:checked ~ .mobile-menu { display: flex; }
-  nav { height: 68px; }
+  nav { height: 88px; }
   .nav-inner {
     display: flex;
     align-items: center;
@@ -232,7 +232,7 @@ nav {
     left: 50%;
     transform: translateX(-50%);
   }
-  .logo-img { height: 54px; }
+  .logo-img { height: 81px; }
   .hamburger {
     position: absolute;
     right: 20px;
