@@ -67,7 +67,10 @@
   <!-- Hero -->
   <section class="hero">
     <div class="hero-bg">
-      <img src="hero-bg.webp" alt="" class="hero-bg-img" style="object-position:0% 15%">
+      <picture>
+        <source media="(max-width: 960px)" srcset="hero-bg-mobile.webp" />
+        <img src="hero-bg.webp" alt="" class="hero-bg-img" style="object-position:center center">
+      </picture>
     </div>
     <div class="hero-overlay"></div>
     <div class="hero-content">

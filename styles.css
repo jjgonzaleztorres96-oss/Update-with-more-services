@@ -3009,8 +3009,7 @@ section { padding: 100px 32px; }
 
 /* ── Responsive ── */
 @media (max-width: 960px) {
-  /* Show left side of hero image on mobile/tablet where painter is */
-  .hero-bg-img { object-position: 0% 15% !important; }
+  /* hero image position handled by <picture> srcset on mobile */
   section { padding: 72px 24px; }
   .services-grid { grid-template-columns: 1fr 1fr; }
   .testimonial-grid { grid-template-columns: 1fr; }
