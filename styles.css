@@ -220,15 +220,17 @@ nav {
   .nav-phone, .nav-sep, .nav-socials, .nav-cta { display: none; }
   .hamburger { display: flex; }
   #menu-toggle:checked ~ .mobile-menu { display: flex; }
-  /* Center logo on mobile */
+  nav { height: 68px; }
   .nav-inner {
     display: flex;
     justify-content: center;
     position: relative;
+    padding: 0 20px;
   }
+  .logo-img { height: 54px; }
   .hamburger {
     position: absolute;
-    right: 32px;
+    right: 20px;
     top: 50%;
     transform: translateY(-50%);
   }
@@ -3116,12 +3118,12 @@ section { padding: 100px 32px; }
   transform: translateY(-50%);
   background: var(--accent);
   color: var(--white);
-  font-size: 0.62rem;
+  font-size: 0.6rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 8px 13px;
-  border-radius: var(--radius);
+  padding: 7px 12px;
+  border-radius: 3px;
   border: none;
   cursor: pointer;
   white-space: nowrap;
