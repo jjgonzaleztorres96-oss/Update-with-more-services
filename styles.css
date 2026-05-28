@@ -3093,6 +3093,8 @@ section { padding: 100px 32px; }
   /* Hero */
   .hero-content { padding: 60px 20px; }
   .hero h1 { font-size: clamp(2rem, 8vw, 3rem); }
+  /* Shift hero image right on mobile so painter is fully visible */
+  .hero-bg-img { object-position: 78% center; }
 }
 
 /* ════════════════════════════════════════════
