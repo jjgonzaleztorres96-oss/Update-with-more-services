@@ -3009,8 +3009,8 @@ section { padding: 100px 32px; }
 
 /* ── Responsive ── */
 @media (max-width: 960px) {
-  /* Shift hero image right on mobile/tablet to show painter */
-  .hero-bg-img { object-position: 50% 15% !important; }
+  /* Show left side of hero image on mobile/tablet where painter is */
+  .hero-bg-img { object-position: 0% 15% !important; }
   section { padding: 72px 24px; }
   .services-grid { grid-template-columns: 1fr 1fr; }
   .testimonial-grid { grid-template-columns: 1fr; }
@@ -3095,8 +3095,8 @@ section { padding: 100px 32px; }
   /* Hero */
   .hero-content { padding: 60px 20px; }
   .hero h1 { font-size: clamp(2rem, 8vw, 3rem); }
-  /* Shift hero image right + up on mobile so painter is fully visible */
-  .hero-bg-img { object-position: right 15% !important; }
+  /* Show left side of hero image on mobile where painter is */
+  .hero-bg-img { object-position: 0% 15% !important; }
 }
 
 /* ════════════════════════════════════════════
