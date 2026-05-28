@@ -223,9 +223,14 @@ nav {
   nav { height: 68px; }
   .nav-inner {
     display: flex;
-    justify-content: center;
+    align-items: center;
     position: relative;
     padding: 0 20px;
+  }
+  .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
   }
   .logo-img { height: 54px; }
   .hamburger {
