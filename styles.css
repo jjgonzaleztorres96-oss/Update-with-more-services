@@ -3011,7 +3011,7 @@ section { padding: 100px 32px; }
 @media (max-width: 960px) {
   /* Swap hero to portrait mobile image via background-image */
   .hero-bg {
-    background-image: url('hero-bg-mobile.jpg');
+    background-image: url('hero-mobile-v2.jpg');
     background-size: cover;
     background-position: center center;
   }
