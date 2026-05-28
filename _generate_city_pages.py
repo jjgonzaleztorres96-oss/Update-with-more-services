@@ -109,7 +109,7 @@ CITIES = [
       ("Are you fully insured for work in Markham?",
        "Yes — we carry full general liability insurance. You'll receive a copy of our insurance certificate before any work begins."),
     ],
-    "nearby": ["toronto", "richmond-hill", "vaughan", "aurora"],
+    "nearby": ["toronto", "richmond-hill", "aurora", "newmarket"],
   },
   {
     "slug": "woodbridge",
@@ -161,7 +161,7 @@ CITIES = [
       ("Do you paint millwork and built-ins?",
        "Yes — built-ins, wainscoting, coffered ceilings, and decorative millwork are all within our scope. We use the appropriate primers and topcoats for each surface type."),
     ],
-    "nearby": ["vaughan", "woodbridge", "aurora", "toronto"],
+    "nearby": ["vaughan", "woodbridge", "aurora", "newmarket"],
   },
   {
     "slug": "aurora",
@@ -187,7 +187,7 @@ CITIES = [
       ("Which Aurora neighbourhoods do you serve?",
        "All of Aurora — including the historic Yonge Street corridor, Aurora Heights, Bayview Wellington, Aurora Grove, and Vandorf-Springhill."),
     ],
-    "nearby": ["richmond-hill", "newmarket", "king-city", "vaughan"],
+    "nearby": ["richmond-hill", "newmarket", "king-city", "markham"],
   },
   {
     "slug": "newmarket",
@@ -213,7 +213,7 @@ CITIES = [
       ("Do you offer exterior painting in Newmarket?",
        "Yes — exterior painting is a core service. We work on siding, brick, stucco, soffit, fascia, and trim. Best booked in spring or early fall for ideal temperature and humidity conditions."),
     ],
-    "nearby": ["aurora", "richmond-hill", "vaughan", "toronto"],
+    "nearby": ["aurora", "king-city", "richmond-hill", "markham"],
   },
 ]
 

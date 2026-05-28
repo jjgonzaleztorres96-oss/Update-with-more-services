@@ -2657,6 +2657,19 @@ section { padding: 100px 32px; }
 .areas-city-cell {
   background: var(--linen);
   padding: 40px 32px;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: background 0.22s;
+}
+a.areas-city-cell:hover {
+  background: var(--linen-2);
+}
+a.areas-city-cell:hover .area-city-name {
+  color: var(--accent);
+}
+a.areas-city-cell .area-city-desc {
+  color: var(--accent);
 }
 
 .area-city-name {
