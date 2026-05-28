@@ -301,8 +301,7 @@ nav {
 
 @media (max-width: 960px) {
   .hero-bg {
-    background-image: url('painter-phone.jpg');
-    background-position: center top;
+    background-image: none;
   }
 }
 
