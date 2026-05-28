@@ -305,7 +305,7 @@ nav {
   }
   .hero-bg {
     background-image: url('hero-mobile-painter.jpg');
-    background-position: center center;
+    background-position: 30% center;
     opacity: 0.55;
   }
 }
