@@ -305,6 +305,14 @@ nav {
   opacity: 0.55;
 }
 
+/* Mobile shows portrait image, desktop shows landscape */
+.hero-bg-mobile { display: none; }
+.hero-bg-desktop { display: block; }
+@media (max-width: 960px) {
+  .hero-bg-mobile { display: block; }
+  .hero-bg-desktop { display: none; }
+}
+
 /* Placeholder for when there's no real image */
 .hero-bg-placeholder {
   width: 100%;
@@ -3009,13 +3017,7 @@ section { padding: 100px 32px; }
 
 /* ── Responsive ── */
 @media (max-width: 960px) {
-  /* Swap hero to portrait mobile image via background-image */
-  .hero-bg {
-    background-image: url('hero-mobile-v2.jpg');
-    background-size: cover;
-    background-position: center center;
-  }
-  .hero-bg-img { display: none; }
+  /* hero image swap handled by .hero-bg-mobile / .hero-bg-desktop classes */
   section { padding: 72px 24px; }
   .services-grid { grid-template-columns: 1fr 1fr; }
   .testimonial-grid { grid-template-columns: 1fr; }
