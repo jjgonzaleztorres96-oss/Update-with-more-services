@@ -304,6 +304,9 @@ nav {
     background-image: none;
     opacity: 1;
   }
+  .hero {
+    display: none;
+  }
 }
 
 /* Placeholder for when there's no real image */
