@@ -300,12 +300,13 @@ nav {
 }
 
 @media (max-width: 960px) {
-  .hero-bg {
-    background-image: none;
-    opacity: 1;
-  }
   .hero {
-    display: none;
+    display: flex;
+  }
+  .hero-bg {
+    background-image: url('hero-mobile-painter.jpg');
+    background-position: center center;
+    opacity: 0.55;
   }
 }
 
