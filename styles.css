@@ -354,7 +354,7 @@ nav {
   max-width: var(--max);
   width: 100%;
   margin: 0 auto;
-  padding: 80px 64px;
+  padding: 60px 64px;
 }
 
 .hero-copy {
@@ -366,7 +366,7 @@ nav {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 28px;
+  margin-bottom: 18px;
 }
 
 .eyebrow-dot {
@@ -393,12 +393,12 @@ nav {
 }
 
 .hero h1 {
-  font-size: clamp(3.4rem, 6.5vw, 5.8rem);
+  font-size: clamp(3.2rem, 5.2vw, 5.0rem);
   font-weight: 800;
   line-height: 1.05;
   letter-spacing: -0.03em;
   color: var(--white);
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
 .hero h1 em {
@@ -412,14 +412,14 @@ nav {
   color: rgba(255,255,255,0.68);
   line-height: 1.72;
   max-width: 480px;
-  margin: 0 0 40px;
+  margin: 0 0 28px;
 }
 
 .hero-actions {
   display: flex;
   gap: 14px;
   flex-wrap: wrap;
-  margin-bottom: 44px;
+  margin-bottom: 28px;
 }
 
 .btn-hero-primary {
