@@ -3105,6 +3105,7 @@ section { padding: 100px 32px; }
   .why-stat strong { font-size: 1.6rem; }
   /* Hero */
   .hero-content { padding: 60px 20px; }
+  .hero-eyebrow { margin-top: 40px; }
   .hero h1 { font-size: clamp(2rem, 8vw, 3rem); }
   /* Show left side of hero image on mobile where painter is */
   .hero-bg-img { object-position: 0% 15% !important; }
