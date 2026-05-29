@@ -30,7 +30,7 @@ body {
 }
 
 h1, h2 {
-  font-family: 'Wasted Vindey', 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   line-height: 1.08;
   letter-spacing: -0.01em;
 }
@@ -605,7 +605,7 @@ section { padding: 100px 32px; }
 }
 
 .card-num {
-  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 0.8rem;
   font-weight: 700;
   color: var(--accent);
@@ -669,7 +669,7 @@ section { padding: 100px 32px; }
 }
 
 .why-headline {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: clamp(2.6rem, 4vw, 3.8rem);
   font-weight: 700;
   color: var(--dark);
@@ -710,7 +710,7 @@ section { padding: 100px 32px; }
 
 .why-stat strong {
   display: block;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 2rem;
   font-weight: 700;
   color: var(--dark);
@@ -802,7 +802,7 @@ section { padding: 100px 32px; }
 }
 
 .feat-card h3 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 1.15rem;
   font-weight: 700;
   color: var(--dark);
@@ -901,7 +901,7 @@ section { padding: 100px 32px; }
 }
 
 .reviews-headline {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: clamp(2rem, 4vw, 3.2rem);
   font-weight: 700;
   color: var(--dark);
@@ -1071,7 +1071,7 @@ section { padding: 100px 32px; }
 }
 
 .how-headline {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: clamp(2rem, 3.5vw, 3rem);
   font-weight: 700;
   color: #fff;
@@ -1149,7 +1149,7 @@ section { padding: 100px 32px; }
 }
 
 .how-step h4 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 1.05rem;
   font-weight: 600;
   color: #fff;
@@ -1178,7 +1178,7 @@ section { padding: 100px 32px; }
 }
 
 .faq-headline {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: clamp(2.4rem, 4vw, 3.8rem);
   font-weight: 700;
   color: var(--dark);
@@ -1271,7 +1271,7 @@ section { padding: 100px 32px; }
 }
 
 .quote-main-headline {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: clamp(2.2rem, 3.2vw, 3rem);
   font-weight: 700;
   color: #fff;
@@ -1329,7 +1329,7 @@ section { padding: 100px 32px; }
 }
 
 .quote-form-header h3 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 1.45rem;
   font-weight: 700;
   color: #fff;
@@ -1621,7 +1621,7 @@ section { padding: 100px 32px; }
 }
 
 .svc-overview-headline {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: clamp(3.2rem, 5vw, 5rem);
   font-weight: 700;
   color: var(--dark);
@@ -1729,7 +1729,7 @@ section { padding: 100px 32px; }
 }
 
 .svc-detail-text h2 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: clamp(2.2rem, 3.2vw, 3.2rem);
   font-weight: 700;
   color: var(--dark);
@@ -2060,7 +2060,7 @@ section { padding: 100px 32px; }
 }
 
 .about-hero h1 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: clamp(3rem, 5vw, 5rem);
   font-weight: 700;
   color: #fff;
@@ -2146,7 +2146,7 @@ section { padding: 100px 32px; }
 
 .about-stat strong {
   display: block;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 3rem;
   font-weight: 700;
   color: var(--accent);
@@ -2235,7 +2235,7 @@ section { padding: 100px 32px; }
 .about-value:last-child { padding-right: 0; border-right: none; }
 
 .about-value h3 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 1.15rem;
   font-weight: 700;
   color: #fff;
@@ -2252,7 +2252,7 @@ section { padding: 100px 32px; }
 .about-values-cta { text-align: center; }
 
 .about-values-tagline {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-style: italic;
   font-size: 1.35rem;
   color: var(--muted);
@@ -2658,7 +2658,7 @@ section { padding: 100px 32px; }
 }
 
 .areas-page-title {
-  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: clamp(2.8rem, 4.5vw, 4.2rem);
   font-weight: 700;
   font-style: normal;
@@ -2704,7 +2704,7 @@ a.areas-city-cell .area-city-desc {
 }
 
 .area-city-name {
-  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 1.22rem;
   font-weight: 700;
   font-style: normal;
@@ -2812,7 +2812,7 @@ a.areas-city-cell .area-city-desc {
 }
 
 .blog-card-body h3 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 1.2rem;
   font-weight: 700;
   font-style: normal;
@@ -2925,7 +2925,7 @@ a.areas-city-cell .area-city-desc {
 }
 
 .post-title {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: clamp(2.2rem, 4vw, 3.4rem);
   font-weight: 700;
   font-style: italic;
@@ -2964,7 +2964,7 @@ a.areas-city-cell .area-city-desc {
 }
 
 .post-body h2 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 1.65rem;
   font-weight: 700;
   font-style: italic;
@@ -3047,7 +3047,7 @@ a.areas-city-cell .area-city-desc {
 }
 
 .post-related-links a {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 1.02rem;
   font-style: italic;
   color: var(--dark);
@@ -3299,7 +3299,7 @@ a.areas-city-cell .area-city-desc {
 .est-header-text { flex: 1; }
 .est-title {
   display: block;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 1.05rem;
   font-weight: 700;
   color: #ffffff;
@@ -3624,7 +3624,7 @@ textarea.est-input { resize: vertical; min-height: 72px; }
   border: 2px solid var(--accent);
 }
 .est-success h3 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Relicta', Georgia, serif;
   font-size: 1.4rem;
   color: #fff;
   margin-bottom: 10px;
