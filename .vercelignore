@@ -1,0 +1,20 @@
+# Dev screenshots — not site assets
+*.png
+
+# Internal design file
+preview.html
+
+# Dev utilities
+debug.js
+screenshot.js
+package.json
+package-lock.json
+node_modules/
+
+# Python build scripts
+_generate_city_pages.py
+_inject_animations.py
+_inject_estimate.py
+
+# Docs
+HANDOFF.md
