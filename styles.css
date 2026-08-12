@@ -71,7 +71,7 @@ nav {
 }
 
 .logo-img {
-  height: 109px;
+  height: 93px;
   width: auto;
   flex-shrink: 0;
 }
@@ -233,7 +233,7 @@ nav {
     left: 50%;
     transform: translateX(-50%);
   }
-  .logo-img { height: 93px; }
+  .logo-img { height: 79px; }
   .hamburger {
     position: absolute;
     right: 20px;
