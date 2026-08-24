@@ -4109,6 +4109,18 @@ nav.nav--scrolled {
 
 /* ── Nav Dropdown ── */
 .nav-has-dropdown { position: relative; }
+.nav-has-dropdown > a::after {
+  content: '';
+  display: inline-block;
+  margin-left: 5px;
+  vertical-align: middle;
+  width: 0; height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid rgba(255,255,255,0.55);
+  transition: transform 0.2s;
+}
+.nav-has-dropdown:hover > a::after { transform: rotate(180deg); border-top-color: #fff; }
 .nav-dropdown {
   display: none; position: absolute; top: calc(100% + 8px); left: 50%;
   transform: translateX(-50%);
