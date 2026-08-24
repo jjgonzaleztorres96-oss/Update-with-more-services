@@ -4122,17 +4122,24 @@ nav.nav--scrolled {
 }
 .nav-has-dropdown:hover > a::after { transform: rotate(180deg); border-top-color: #fff; }
 .nav-dropdown {
-  display: none; position: absolute; top: calc(100% + 8px); left: 50%;
+  display: none; position: absolute; top: 100%; left: 50%;
   transform: translateX(-50%);
-  background: #1c1c1c; border: 1px solid rgba(255,255,255,0.1);
-  border-radius: 8px; padding: 8px 0; min-width: 230px;
-  z-index: 600; box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+  background: transparent;
+  padding-top: 8px;
+  min-width: 230px;
+  z-index: 600;
   list-style: none;
 }
 .nav-has-dropdown:hover .nav-dropdown { display: block; }
 .nav-dropdown::before {
-  content: ''; position: absolute; top: -6px; left: 50%; transform: translateX(-50%);
+  content: ''; position: absolute; top: 2px; left: 50%; transform: translateX(-50%);
   border: 6px solid transparent; border-bottom: 6px solid rgba(255,255,255,0.1);
+}
+.nav-dropdown::after {
+  content: ''; position: absolute; top: 8px; left: 0; right: 0; bottom: 0;
+  background: #1c1c1c; border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px; box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+  z-index: -1;
 }
 .nav-dropdown li a {
   display: block; padding: 9px 20px;
