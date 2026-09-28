@@ -713,22 +713,24 @@ section { padding: 100px 32px; }
 }
 
 .why-badge {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 14px;
-  font-family: 'Carlito', Arial, sans-serif;
+  gap: 8px;
   font-size: 0.66rem;
   font-weight: 700;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--accent);
-  margin-bottom: 48px;
+  border: 1px solid rgba(196,96,42,0.35);
+  border-radius: 99px;
+  padding: 6px 14px;
+  margin-bottom: 44px;
 }
 
 .why-dot {
-  display: block;
-  width: 28px;
-  height: 1.5px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
   background: var(--accent);
   flex-shrink: 0;
 }
@@ -764,95 +766,128 @@ section { padding: 100px 32px; }
 .why-body strong { color: var(--dark); font-weight: 700; }
 
 .why-stats {
-  display: flex;
-  gap: 0;
-  margin-top: 44px;
-  padding-top: 36px;
-  border-top: 1px solid var(--linen-2);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: var(--white);
+  border-radius: 10px;
+  border: 1px solid var(--linen-2);
+  overflow: hidden;
 }
 
 .why-stat {
-  flex: 1;
-  padding: 0 32px 0 0;
+  padding: 22px 26px 20px;
+  border-top: 3px solid var(--accent);
+  border-right: 1px solid var(--linen-2);
 }
 
-.why-stat + .why-stat {
-  padding: 0 32px;
-  border-left: 1px solid var(--linen-2);
-}
-
-.why-stat:last-child {
-  padding-right: 0;
-}
+.why-stat:last-child { border-right: none; }
 
 .why-stat strong {
   display: block;
   font-family: 'Noto Serif', Georgia, serif;
-  font-size: 2.2rem;
+  font-size: 2rem;
   font-weight: 700;
   color: var(--dark);
   line-height: 1;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .stat-star { color: var(--accent); }
 
 .why-stat span {
-  font-size: 0.64rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted);
 }
 
-/* ── What Sets Us Apart — editorial list ── */
-.feat-list-section {
+/* ── What Sets Us Apart divider ── */
+.apart-divider {
   background: var(--linen);
-  padding: 0 32px 80px;
+  padding: 0 32px 72px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  max-width: 100%;
 }
 
-.feat-list {
+.apart-line {
+  flex: 1;
+  height: 1px;
+  background: var(--linen-2);
+}
+
+.apart-label {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+/* ── Feature Cards ── */
+.feat-cards-section {
+  background: var(--linen);
+  padding: 0 32px 64px;
+}
+
+.feat-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
   max-width: var(--max);
   margin: 0 auto;
 }
 
-.feat-row {
-  display: grid;
-  grid-template-columns: 56px 280px 1fr;
-  gap: 0 52px;
-  align-items: baseline;
-  padding: 36px 0;
-  border-top: 1px solid var(--linen-2);
-  transition: background 0.18s;
+.feat-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 36px 32px 40px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.04);
 }
 
-.feat-row:last-child { border-bottom: 1px solid var(--linen-2); }
-
-.feat-row-num {
-  font-family: 'Carlito', Arial, sans-serif;
-  font-size: 0.64rem;
+.feat-num {
+  display: block;
+  font-size: 0.7rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   color: var(--accent);
-  padding-top: 3px;
+  margin-bottom: 18px;
 }
 
-.feat-row-title {
+.feat-icon-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: rgba(196,96,42,0.07);
+  border: 1px solid rgba(196,96,42,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.feat-icon-wrap svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--accent);
+}
+
+.feat-card h3 {
   font-family: 'Noto Serif', Georgia, serif;
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   font-weight: 700;
   color: var(--dark);
+  margin-bottom: 12px;
   letter-spacing: -0.01em;
-  line-height: 1.3;
-  transition: color 0.18s;
 }
 
-.feat-row:hover .feat-row-title { color: var(--accent); }
-
-.feat-row-desc {
-  font-size: 0.9rem;
+.feat-card p {
+  font-size: 0.875rem;
   color: var(--muted);
-  line-height: 1.78;
+  line-height: 1.72;
 }
 
 /* ── Quote CTA bar ── */
@@ -3291,10 +3326,7 @@ a.areas-city-cell .area-city-desc {
   .post-author-bio { flex-direction: column; }
   .services-header { grid-template-columns: 1fr; }
   .why-inner { grid-template-columns: 1fr; gap: 40px; }
-  .feat-row { grid-template-columns: 44px 1fr; grid-template-rows: auto auto; gap: 6px 24px; padding: 28px 0; align-items: start; }
-  .feat-row-num { grid-column: 1; grid-row: 1; }
-  .feat-row-title { grid-column: 2; grid-row: 1; }
-  .feat-row-desc { grid-column: 1 / -1; grid-row: 2; padding-left: 68px; }
+  .feat-cards-grid { grid-template-columns: 1fr 1fr; }
   .quote-cta-inner { flex-direction: column; align-items: flex-start; gap: 24px; }
   /* How It Works — collapse from 5 to 2 cols */
   .how-steps { grid-template-columns: repeat(2, 1fr); gap: 24px; }
@@ -3340,8 +3372,9 @@ a.areas-city-cell .area-city-desc {
   .footer-links { display: none; }
   .trust-inner { gap: 20px; justify-content: flex-start; }
   .why-section { padding: 64px 20px 48px; }
-  .feat-list-section { padding: 0 20px 56px; }
-  .feat-row-desc { padding-left: 0; }
+  .feat-cards-grid { grid-template-columns: 1fr; }
+  .feat-cards-section { padding: 0 20px 48px; }
+  .apart-divider { padding: 0 20px 56px; }
   .quote-cta-bar { padding: 0 20px 72px; }
   .quote-checks { gap: 16px; }
   /* How It Works — single column */
@@ -3354,10 +3387,9 @@ a.areas-city-cell .area-city-desc {
   /* Footer — single column */
   .site-footer-inner { grid-template-columns: 1fr; gap: 32px; padding: 48px 20px 36px; }
   .footer-bottom-inner { flex-direction: column; align-items: flex-start; gap: 8px; }
-  /* Why stats — reduce padding on narrow screens */
-  .why-stat { padding: 0 18px 0 0; }
-  .why-stat + .why-stat { padding: 0 18px; }
-  .why-stat strong { font-size: 1.7rem; }
+  /* Why stats — keep 3 col but reduce padding */
+  .why-stat { padding: 16px 14px; }
+  .why-stat strong { font-size: 1.6rem; }
   /* Hero */
   .hero { align-items: flex-start; }
   .hero-content { padding: 60px 24px 52px; }
