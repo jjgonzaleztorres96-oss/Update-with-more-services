@@ -805,7 +805,7 @@ section { padding: 72px 32px; }
 }
 
 .service-card h3 { font-size: 1.05rem; margin-bottom: 10px; }
-.service-card p { font-size: 0.88rem; color: var(--muted); line-height: 1.7; margin-bottom: 20px; }
+.service-card p { font-size: 0.95rem; color: var(--muted); line-height: 1.7; margin-bottom: 20px; }
 
 .service-link {
   font-size: 0.72rem;
@@ -874,7 +874,7 @@ section { padding: 72px 32px; }
 }
 
 .why-body {
-  font-size: 0.97rem;
+  font-size: 1.08rem;
   color: var(--muted);
   line-height: 1.78;
   margin-bottom: 32px;
@@ -1201,7 +1201,7 @@ section { padding: 72px 32px; }
 }
 
 .review-card blockquote {
-  font-size: 0.875rem;
+  font-size: 0.97rem;
   color: var(--text);
   line-height: 1.72;
   margin-bottom: 24px;
@@ -1384,7 +1384,7 @@ section { padding: 72px 32px; }
 
 .how-step h4 {
   font-family: 'Noto Serif', Georgia, serif;
-  font-size: 1.05rem;
+  font-size: 1.15rem;
   font-weight: 600;
   color: #fff;
   margin-bottom: 12px;
@@ -1394,7 +1394,7 @@ section { padding: 72px 32px; }
 .how-step-active h4 { color: var(--accent); }
 
 .how-step p {
-  font-size: 0.84rem;
+  font-size: 0.95rem;
   color: rgba(255,255,255,0.5);
   line-height: 1.65;
   margin: 0;
@@ -1470,7 +1470,7 @@ a.how-step:hover { opacity: 0.78; }
 
 .faq-answer {
   padding: 0 0 24px;
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: var(--muted);
   line-height: 1.75;
   max-width: 620px;
@@ -1522,7 +1522,7 @@ a.how-step:hover { opacity: 0.78; }
 }
 
 .quote-body {
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   color: rgba(255,255,255,0.55);
   line-height: 1.75;
   margin-bottom: 36px;
@@ -1545,7 +1545,7 @@ a.how-step:hover { opacity: 0.78; }
   display: flex;
   align-items: center;
   gap: 16px;
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: rgba(255,255,255,0.7);
   line-height: 1.4;
 }
