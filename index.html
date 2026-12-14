@@ -408,36 +408,62 @@
 
   <!-- Before & After -->
   <section style="background:var(--dark);padding:60px 0">
-    <div class="section-inner" style="max-width:760px;margin:0 auto;padding:0 24px">
-      <div style="text-align:center;margin-bottom:48px">
+    <div style="max-width:760px;margin:0 auto;padding:0 24px">
+      <div style="text-align:center;margin-bottom:36px">
         <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:12px">The Work</span>
         <h2 style="font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:700;color:#fff;letter-spacing:-0.02em;line-height:1.15;margin:0">Before &amp; After</h2>
-        <p style="color:rgba(255,255,255,0.55);font-size:1rem;margin:14px auto 0;max-width:480px;line-height:1.65">Same room. Same home. The difference is preparation, the right products, and people who care about the finish.</p>
+        <p style="color:rgba(255,255,255,0.55);font-size:1rem;margin:14px auto 0;max-width:480px;line-height:1.65">Same room. Same home. Drag to reveal the difference.</p>
       </div>
-      <div class="ba-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
-        <div>
-          <div style="font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:10px;padding-left:4px">Before</div>
-          <div style="border-radius:16px;overflow:hidden;position:relative">
-            <video src="after-grey-room.mp4" autoplay muted loop playsinline style="width:100%;display:block;border-radius:16px"></video>
-            <div style="position:absolute;bottom:14px;left:14px;background:rgba(0,0,0,0.55);backdrop-filter:blur(6px);border-radius:8px;padding:6px 14px;font-size:0.78rem;font-weight:600;color:#fff;letter-spacing:0.04em">BEFORE</div>
+
+      <div id="ba-slider" style="position:relative;border-radius:16px;overflow:hidden;cursor:ew-resize;user-select:none;touch-action:none">
+        <!-- Before video (full width, bottom layer) -->
+        <video src="before-blue-room.mp4" autoplay muted loop playsinline style="width:100%;display:block"></video>
+        <!-- After video (clipped, top layer) -->
+        <div id="ba-after" style="position:absolute;inset:0;overflow:hidden;width:50%">
+          <video src="after-grey-room.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;min-width:200%"></video>
+        </div>
+        <!-- Divider line -->
+        <div id="ba-line" style="position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;transform:translateX(-50%);pointer-events:none">
+          <!-- Handle -->
+          <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 12px rgba(0,0,0,0.4)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/><polyline points="9 18 3 12 9 6" transform="translate(6,0)"/></svg>
           </div>
         </div>
-        <div>
-          <div style="font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;padding-left:4px">After</div>
-          <div style="border-radius:16px;overflow:hidden;position:relative">
-            <video src="before-blue-room.mp4" autoplay muted loop playsinline style="width:100%;display:block;border-radius:16px"></video>
-            <div style="position:absolute;bottom:14px;left:14px;background:rgba(196,96,42,0.85);backdrop-filter:blur(6px);border-radius:8px;padding:6px 14px;font-size:0.78rem;font-weight:600;color:#fff;letter-spacing:0.04em">AFTER</div>
-          </div>
-        </div>
+        <!-- Labels -->
+        <div style="position:absolute;bottom:14px;left:14px;background:rgba(0,0,0,0.55);backdrop-filter:blur(6px);border-radius:8px;padding:5px 12px;font-size:0.75rem;font-weight:700;color:#fff;letter-spacing:0.06em;pointer-events:none">BEFORE</div>
+        <div style="position:absolute;bottom:14px;right:14px;background:rgba(196,96,42,0.9);backdrop-filter:blur(6px);border-radius:8px;padding:5px 12px;font-size:0.75rem;font-weight:700;color:#fff;letter-spacing:0.06em;pointer-events:none">AFTER</div>
       </div>
-      <p style="text-align:center;color:rgba(255,255,255,0.4);font-size:0.82rem;margin-top:18px">Interior repaint — North York custom home</p>
+      <p style="text-align:center;color:rgba(255,255,255,0.35);font-size:0.8rem;margin-top:14px">Interior repaint — North York custom home</p>
     </div>
-    <style>
-      @media(max-width:640px){
-        .ba-grid{grid-template-columns:1fr !important}
-      }
-    </style>
   </section>
+  <script>
+  (function(){
+    var slider = document.getElementById('ba-slider');
+    var after  = document.getElementById('ba-after');
+    var line   = document.getElementById('ba-line');
+    if(!slider) return;
+    function setPos(x){
+      var rect = slider.getBoundingClientRect();
+      var pct  = Math.min(Math.max((x - rect.left) / rect.width, 0.02), 0.98);
+      after.style.width = (pct * 100) + '%';
+      line.style.left   = (pct * 100) + '%';
+    }
+    slider.addEventListener('mousedown', function(e){
+      e.preventDefault();
+      setPos(e.clientX);
+      function onMove(e){ setPos(e.clientX); }
+      function onUp(){ document.removeEventListener('mousemove', onMove); document.removeEventListener('mouseup', onUp); }
+      document.addEventListener('mousemove', onMove);
+      document.addEventListener('mouseup', onUp);
+    });
+    slider.addEventListener('touchstart', function(e){
+      function onMove(e){ setPos(e.touches[0].clientX); }
+      function onEnd(){ document.removeEventListener('touchmove', onMove); document.removeEventListener('touchend', onEnd); }
+      document.addEventListener('touchmove', onMove, {passive:true});
+      document.addEventListener('touchend', onEnd);
+    }, {passive:true});
+  })();
+  </script>
 
   <!-- Reviews -->
   <section class="reviews-section" id="reviews">
