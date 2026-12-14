@@ -407,44 +407,45 @@
   </div>
 
   <!-- Before & After -->
-  <section style="background:var(--dark);padding:72px 0">
-    <div style="max-width:900px;margin:0 auto;padding:0 24px">
+  <section style="background:var(--dark);padding:56px 0">
+    <div style="max-width:780px;margin:0 auto;padding:0 24px">
 
-      <div style="text-align:center;margin-bottom:40px">
+      <div style="text-align:center;margin-bottom:32px">
         <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:12px">The Work</span>
-        <h2 style="font-size:clamp(1.8rem,3vw,2.4rem);font-weight:700;color:#fff;letter-spacing:-0.02em;line-height:1.15;margin:0 0 12px">Before &amp; After</h2>
-        <p style="color:rgba(255,255,255,0.5);font-size:0.95rem;margin:0 auto;max-width:420px;line-height:1.65">Interior repaint — North York custom home.</p>
+        <h2 style="font-size:clamp(1.6rem,2.8vw,2.2rem);font-weight:700;color:#fff;letter-spacing:-0.02em;line-height:1.15;margin:0 0 10px">Before &amp; After</h2>
+        <p style="color:rgba(255,255,255,0.5);font-size:0.9rem;margin:0 auto;max-width:380px;line-height:1.6">Interior repaint — North York custom home.</p>
       </div>
 
-      <div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px">
+      <div id="ba-grid" style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px">
 
         <!-- Before -->
-        <div style="position:relative;border-radius:14px;overflow:hidden;aspect-ratio:9/16;background:#1a1a1a">
+        <div class="ba-card" style="position:relative;border-radius:12px;overflow:hidden;height:clamp(220px,36vh,340px);background:#1a1a1a">
           <video src="after-grey-room.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>
           <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.5) 0%,transparent 50%)"></div>
-          <div style="position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.6);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.15);border-radius:20px;padding:5px 16px;font-size:0.72rem;font-weight:700;color:rgba(255,255,255,0.8);letter-spacing:0.1em;white-space:nowrap">BEFORE</div>
+          <div style="position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.6);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.15);border-radius:20px;padding:4px 14px;font-size:0.68rem;font-weight:700;color:rgba(255,255,255,0.8);letter-spacing:0.1em;white-space:nowrap">BEFORE</div>
         </div>
 
         <!-- Arrow -->
-        <div style="display:flex;flex-direction:column;align-items:center;gap:6px">
-          <div style="width:40px;height:40px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;flex-shrink:0">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        <div id="ba-arrow" style="display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <div style="width:36px;height:36px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </div>
         </div>
 
         <!-- After -->
-        <div style="position:relative;border-radius:14px;overflow:hidden;aspect-ratio:9/16;background:#1a1a1a">
+        <div class="ba-card" style="position:relative;border-radius:12px;overflow:hidden;height:clamp(220px,36vh,340px);background:#1a1a1a">
           <video src="before-blue-room.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>
           <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.5) 0%,transparent 50%)"></div>
-          <div style="position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:var(--accent);border-radius:20px;padding:5px 16px;font-size:0.72rem;font-weight:700;color:#fff;letter-spacing:0.1em;white-space:nowrap">AFTER</div>
+          <div style="position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:var(--accent);border-radius:20px;padding:4px 14px;font-size:0.68rem;font-weight:700;color:#fff;letter-spacing:0.1em;white-space:nowrap">AFTER</div>
         </div>
 
       </div>
     </div>
     <style>
-      @media(max-width:560px){
-        #ba-section-grid{grid-template-columns:1fr !important}
+      @media(max-width:580px){
+        #ba-grid{grid-template-columns:1fr !important;gap:10px !important}
         #ba-arrow{display:none !important}
+        .ba-card{height:200px !important}
       }
     </style>
   </section>
