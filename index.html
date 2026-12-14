@@ -412,43 +412,54 @@
 
       <div style="text-align:center;margin-bottom:44px">
         <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:12px">The Work</span>
-        <h2 style="font-size:clamp(1.8rem,3vw,2.6rem);font-weight:700;color:#fff;letter-spacing:-0.02em;line-height:1.15;margin:0 0 12px">Before &amp; After</h2>
-        <p style="color:rgba(255,255,255,0.45);font-size:0.9rem;margin:0">Interior repaint — North York custom home.</p>
+        <h2 style="font-size:clamp(1.8rem,3vw,2.6rem);font-weight:700;color:#fff;letter-spacing:-0.02em;line-height:1.15;margin:0">Before &amp; After</h2>
       </div>
 
-      <!-- Single unified panel: no gap, divider line in center -->
-      <div id="ba-wrap" style="position:relative;display:grid;grid-template-columns:1fr 1fr;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.08);box-shadow:0 24px 64px rgba(0,0,0,0.5)">
-
-        <!-- BEFORE -->
-        <div id="ba-before" style="position:relative;aspect-ratio:10/9">
+      <!-- Panel 1: Interior repaint -->
+      <p style="color:rgba(255,255,255,0.35);font-size:0.78rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin:0 0 10px">Interior Repaint · North York</p>
+      <div class="ba-wrap" style="position:relative;display:grid;grid-template-columns:1fr 1fr;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.08);box-shadow:0 24px 64px rgba(0,0,0,0.5)">
+        <div class="ba-before" style="position:relative;aspect-ratio:10/9">
           <video src="after-grey-room.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)"></video>
           <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.5) 0%,transparent 45%)"></div>
           <span style="position:absolute;top:18px;left:18px;background:rgba(0,0,0,0.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.92);font-size:0.6rem;font-weight:800;letter-spacing:0.16em;padding:6px 13px;border-radius:6px">BEFORE</span>
         </div>
-
-        <!-- AFTER -->
-        <div id="ba-after" style="position:relative;aspect-ratio:10/9">
+        <div class="ba-after" style="position:relative;aspect-ratio:10/9">
           <video src="before-blue-room.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>
           <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.4) 0%,transparent 45%)"></div>
           <span style="position:absolute;top:18px;right:18px;background:var(--accent);color:#fff;font-size:0.6rem;font-weight:800;letter-spacing:0.16em;padding:6px 13px;border-radius:6px">AFTER</span>
         </div>
-
-        <!-- Accent divider line -->
-        <div id="ba-line" style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--accent);transform:translateX(-50%);z-index:3"></div>
-
-        <!-- Arrow circle -->
-        <div id="ba-btn" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:4;width:42px;height:42px;border-radius:50%;background:var(--accent);border:3px solid #111;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,0.5)">
+        <div class="ba-line" style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--accent);transform:translateX(-50%);z-index:3"></div>
+        <div class="ba-btn" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:4;width:42px;height:42px;border-radius:50%;background:var(--accent);border:3px solid #111;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,0.5)">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </div>
-
       </div>
+
+      <!-- Panel 2: Exterior deck -->
+      <p style="color:rgba(255,255,255,0.35);font-size:0.78rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin:32px 0 10px">Exterior Deck Stain · North York</p>
+      <div class="ba-wrap" style="position:relative;display:grid;grid-template-columns:1fr 1fr;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.08);box-shadow:0 24px 64px rgba(0,0,0,0.5)">
+        <div class="ba-before" style="position:relative;aspect-ratio:10/9">
+          <img src="ba-deck-before.webp" alt="Deck before staining" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">
+          <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.5) 0%,transparent 45%)"></div>
+          <span style="position:absolute;top:18px;left:18px;background:rgba(0,0,0,0.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.92);font-size:0.6rem;font-weight:800;letter-spacing:0.16em;padding:6px 13px;border-radius:6px">BEFORE</span>
+        </div>
+        <div class="ba-after" style="position:relative;aspect-ratio:10/9">
+          <img src="ba-deck-after.webp" alt="Deck after staining" style="width:100%;height:100%;object-fit:cover;display:block">
+          <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.4) 0%,transparent 45%)"></div>
+          <span style="position:absolute;top:18px;right:18px;background:var(--accent);color:#fff;font-size:0.6rem;font-weight:800;letter-spacing:0.16em;padding:6px 13px;border-radius:6px">AFTER</span>
+        </div>
+        <div class="ba-line" style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--accent);transform:translateX(-50%);z-index:3"></div>
+        <div class="ba-btn" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:4;width:42px;height:42px;border-radius:50%;background:var(--accent);border:3px solid #111;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,0.5)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </div>
+      </div>
+
     </div>
     <style>
       @media(max-width:580px){
-        #ba-wrap{grid-template-columns:1fr !important;border-radius:12px !important}
-        #ba-before,#ba-after{aspect-ratio:5/4 !important}
-        #ba-line{top:50% !important;bottom:auto !important;left:0 !important;right:0 !important;width:100% !important;height:2px !important;transform:translateY(-50%) !important}
-        #ba-btn{top:50% !important;left:50% !important;transform:translate(-50%,-50%) rotate(90deg) !important}
+        .ba-wrap{grid-template-columns:1fr !important;border-radius:12px !important}
+        .ba-before,.ba-after{aspect-ratio:5/4 !important}
+        .ba-line{top:50% !important;bottom:auto !important;left:0 !important;right:0 !important;width:100% !important;height:2px !important;transform:translateY(-50%) !important}
+        .ba-btn{top:50% !important;left:50% !important;transform:translate(-50%,-50%) rotate(90deg) !important}
       }
     </style>
   </section>
