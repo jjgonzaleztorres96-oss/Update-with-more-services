@@ -826,7 +826,7 @@ section { padding: 72px 32px; }
 /* ── Why Cornerstone ── */
 .why-section {
   background: var(--linen);
-  padding: 68px 32px 52px;
+  padding: 100px 32px 88px;
 }
 
 .why-badge {
@@ -841,7 +841,7 @@ section { padding: 72px 32px; }
   border: 1px solid rgba(196,96,42,0.35);
   border-radius: 99px;
   padding: 6px 14px;
-  margin-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 .why-dot {
@@ -854,18 +854,18 @@ section { padding: 72px 32px; }
 
 .why-inner {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 55fr 45fr;
   gap: 80px;
-  align-items: start;
+  align-items: center;
 }
 
 .why-headline {
   font-family: 'Noto Serif', Georgia, serif;
-  font-size: clamp(2.6rem, 4vw, 3.8rem);
+  font-size: clamp(3rem, 5vw, 4.8rem);
   font-weight: 700;
   color: var(--dark);
-  line-height: 1.18;
-  letter-spacing: -0.01em;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
 }
 
 .why-headline em {
@@ -874,10 +874,10 @@ section { padding: 72px 32px; }
 }
 
 .why-body {
-  font-size: 1.08rem;
+  font-size: 1.1rem;
   color: var(--muted);
-  line-height: 1.78;
-  margin-bottom: 32px;
+  line-height: 1.8;
+  margin-bottom: 36px;
 }
 
 .why-body strong { color: var(--dark); font-weight: 700; }
@@ -885,16 +885,16 @@ section { padding: 72px 32px; }
 .why-stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  background: var(--white);
-  border-radius: 10px;
-  border: 1px solid var(--linen-2);
+  background: var(--dark);
+  border-radius: 14px;
   overflow: hidden;
+  margin-bottom: 28px;
 }
 
 .why-stat {
-  padding: 22px 26px 20px;
+  padding: 28px 24px 24px;
   border-top: 3px solid var(--accent);
-  border-right: 1px solid var(--linen-2);
+  border-right: 1px solid rgba(255,255,255,0.07);
 }
 
 .why-stat:last-child { border-right: none; }
@@ -902,22 +902,39 @@ section { padding: 72px 32px; }
 .why-stat strong {
   display: block;
   font-family: 'Noto Serif', Georgia, serif;
-  font-size: 2rem;
+  font-size: 2.6rem;
   font-weight: 700;
-  color: var(--dark);
+  color: #fff;
   line-height: 1;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .stat-star { color: var(--accent); }
 
 .why-stat span {
-  font-size: 0.62rem;
+  font-size: 0.6rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: rgba(255,255,255,0.4);
 }
+
+.why-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 15px 28px;
+  border-radius: 8px;
+  transition: background 0.2s, transform 0.2s;
+}
+.why-cta:hover { background: #b05526; transform: translateY(-1px); }
 
 /* ── What Sets Us Apart divider ── */
 .apart-divider {
@@ -3655,8 +3672,8 @@ a.areas-city-cell .area-city-desc {
   .site-footer-inner { grid-template-columns: 1fr; gap: 32px; padding: 48px 20px 36px; }
   .footer-bottom-inner { flex-direction: column; align-items: flex-start; gap: 8px; }
   /* Why stats — keep 3 col but reduce padding */
-  .why-stat { padding: 16px 14px; }
-  .why-stat strong { font-size: 1.6rem; }
+  .why-stat { padding: 18px 14px; }
+  .why-stat strong { font-size: 1.8rem; }
   /* Hero — use small viewport height so stats bar sits above browser chrome */
   .hero { align-items: flex-start; min-height: 100svh; }
   .hero-content { padding: 52px 24px 120px; }
