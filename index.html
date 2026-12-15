@@ -548,22 +548,48 @@
         baShow((idx + dir + pairs.length) % pairs.length);
       };
 
+      // Build flat gallery: [before0, after0, before1, after1, ...]
+      var gallery = [];
+      pairs.forEach(function(p){
+        gallery.push({ html: p.before, label: p.label, side: 'BEFORE' });
+        gallery.push({ html: p.after,  label: p.label, side: 'AFTER'  });
+      });
+      var lbIdx = 0;
+
+      function lbShow(i){
+        lbIdx = (i + gallery.length) % gallery.length;
+        var item = gallery[lbIdx];
+        var html = item.html
+          .replace(/filter:[^;'"]+;?/g,'')
+          .replace(/width:100%;height:100%;object-fit:cover;display:block/g,
+            'max-width:88vw;max-height:80vh;width:auto;height:auto;object-fit:contain;display:block;border-radius:8px');
+        var content = document.getElementById('ba-lb-content');
+        content.style.opacity = '0';
+        setTimeout(function(){
+          content.innerHTML = html;
+          var v = content.querySelector('video');
+          if(v){ v.muted=true; v.loop=true; v.play(); }
+          content.style.opacity = '1';
+        }, 180);
+        // Update badge
+        var badge = document.getElementById('ba-lb-badge');
+        badge.textContent = item.side;
+        badge.style.background = item.side === 'AFTER' ? 'var(--accent)' : 'rgba(0,0,0,0.72)';
+        document.getElementById('ba-lb-label').textContent = item.label;
+        // Update counter
+        document.getElementById('ba-lb-counter').textContent = (lbIdx+1) + ' / ' + gallery.length;
+      }
+
       window.baOpen = function(side){
-        var html = side === 'before'
-          ? pairs[idx].before
-          : pairs[idx].after;
-        // Strip brightness filter for lightbox view
-        html = html.replace(/filter:[^;'"]+;?/g,'');
-        // Make media fill the lightbox
-        html = html.replace(/width:100%;height:100%;object-fit:cover;display:block/g,
-          'max-width:90vw;max-height:85vh;object-fit:contain;display:block;border-radius:8px');
+        var startIdx = idx * 2 + (side === 'after' ? 1 : 0);
         var lb = document.getElementById('ba-lightbox');
-        document.getElementById('ba-lb-content').innerHTML = html;
-        // Autoplay video in lightbox
-        var v = document.getElementById('ba-lb-content').querySelector('video');
-        if(v){ v.muted=true; v.loop=true; v.play(); }
         lb.style.display = 'flex';
         document.body.style.overflow = 'hidden';
+        lbShow(startIdx);
+      };
+
+      window.lbNav = function(dir){
+        lbShow(lbIdx + dir);
       };
 
       window.baClose = function(){
@@ -573,9 +599,27 @@
         document.body.style.overflow = '';
       };
 
+      // Keyboard navigation
       document.addEventListener('keydown', function(e){
-        if(e.key === 'Escape') window.baClose();
+        var lb = document.getElementById('ba-lightbox');
+        if(lb.style.display === 'none') return;
+        if(e.key === 'Escape')     window.baClose();
+        if(e.key === 'ArrowLeft')  window.lbNav(-1);
+        if(e.key === 'ArrowRight') window.lbNav(1);
       });
+
+      // Touch/swipe support
+      var lbTouchX = null;
+      document.addEventListener('touchstart', function(e){
+        if(document.getElementById('ba-lightbox').style.display==='none') return;
+        lbTouchX = e.touches[0].clientX;
+      }, {passive:true});
+      document.addEventListener('touchend', function(e){
+        if(document.getElementById('ba-lightbox').style.display==='none' || lbTouchX===null) return;
+        var dx = e.changedTouches[0].clientX - lbTouchX;
+        if(Math.abs(dx) > 40) window.lbNav(dx < 0 ? 1 : -1);
+        lbTouchX = null;
+      }, {passive:true});
 
       baShow(0);
     })();
@@ -583,9 +627,28 @@
   </section>
 
   <!-- Before/After Lightbox -->
-  <div id="ba-lightbox" onclick="if(event.target===this)baClose()" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,0.92);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);align-items:center;justify-content:center">
-    <button onclick="baClose()" aria-label="Close" style="position:absolute;top:20px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,0.25);background:rgba(255,255,255,0.08);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.2rem;line-height:1;transition:background 0.2s" onmouseover="this.style.background='rgba(255,255,255,0.18)'" onmouseout="this.style.background='rgba(255,255,255,0.08)'">✕</button>
-    <div id="ba-lb-content" style="display:flex;align-items:center;justify-content:center"></div>
+  <div id="ba-lightbox" onclick="if(event.target===this)baClose()" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,0.92);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);flex-direction:column;align-items:center;justify-content:center">
+    <!-- Top bar -->
+    <div style="position:absolute;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:16px 20px;pointer-events:none">
+      <div style="display:flex;align-items:center;gap:10px;pointer-events:none">
+        <span id="ba-lb-badge" style="font-size:0.58rem;font-weight:800;letter-spacing:0.14em;padding:5px 11px;border-radius:5px;color:#fff;background:rgba(0,0,0,0.72)">BEFORE</span>
+        <span id="ba-lb-label" style="color:rgba(255,255,255,0.5);font-size:0.78rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase"></span>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <span id="ba-lb-counter" style="color:rgba(255,255,255,0.4);font-size:0.78rem;font-weight:600"></span>
+        <button onclick="baClose()" aria-label="Close" style="pointer-events:all;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,0.22);background:rgba(255,255,255,0.08);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.1rem;line-height:1;transition:background 0.2s" onmouseover="this.style.background='rgba(255,255,255,0.18)'" onmouseout="this.style.background='rgba(255,255,255,0.08)'">✕</button>
+      </div>
+    </div>
+    <!-- Prev arrow -->
+    <button onclick="lbNav(-1)" aria-label="Previous" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,0.22);background:rgba(255,255,255,0.08);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background 0.2s;z-index:1" onmouseover="this.style.background='rgba(196,96,42,0.4)'" onmouseout="this.style.background='rgba(255,255,255,0.08)'">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <!-- Media -->
+    <div id="ba-lb-content" style="display:flex;align-items:center;justify-content:center;transition:opacity 0.18s"></div>
+    <!-- Next arrow -->
+    <button onclick="lbNav(1)" aria-label="Next" style="position:absolute;right:16px;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,0.22);background:rgba(255,255,255,0.08);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background 0.2s;z-index:1" onmouseover="this.style.background='rgba(196,96,42,0.4)'" onmouseout="this.style.background='rgba(255,255,255,0.08)'">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
   </div>
 
   <!-- Reviews -->
