@@ -416,34 +416,15 @@
         <p style="color:rgba(255,255,255,0.5);font-size:clamp(0.9rem,1.4vw,1rem);line-height:1.75;max-width:580px;margin:0 auto">Real transformations from real projects — interior repaints, exterior staining, deck refinishing, and more. We've helped homeowners across <strong style="color:rgba(255,255,255,0.75);font-weight:600">North York</strong>, <strong style="color:rgba(255,255,255,0.75);font-weight:600">Etobicoke</strong>, <strong style="color:rgba(255,255,255,0.75);font-weight:600">Toronto</strong>, and the <strong style="color:rgba(255,255,255,0.75);font-weight:600">GTA</strong> protect and transform their spaces — professionally, on time, and on budget.</p>
       </div>
 
-      <!-- Project label -->
-      <p id="ba-label" style="color:rgba(255,255,255,0.35);font-size:0.78rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin:0 0 10px;transition:opacity 0.3s">Interior Repaint · North York</p>
+      <!-- Project label (mobile only) -->
+      <p id="ba-label" style="color:rgba(255,255,255,0.35);font-size:0.78rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin:0 0 10px;transition:opacity 0.3s"></p>
 
-      <!-- Unified panel -->
-      <div id="ba-wrap" style="position:relative;display:grid;grid-template-columns:1fr 1fr;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.08);box-shadow:0 24px 64px rgba(0,0,0,0.5);transition:opacity 0.35s">
-
-        <!-- BEFORE slot -->
-        <div id="ba-before" style="position:relative;aspect-ratio:10/9;cursor:zoom-in" onclick="baOpen('before')">
-          <div id="ba-before-media" style="width:100%;height:100%;position:absolute;inset:0"></div>
-          <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.5) 0%,transparent 45%);pointer-events:none;z-index:1"></div>
-          <span style="position:absolute;top:18px;left:18px;z-index:2;background:rgba(0,0,0,0.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.92);font-size:0.6rem;font-weight:800;letter-spacing:0.16em;padding:6px 13px;border-radius:6px">BEFORE</span>
-          <span style="position:absolute;bottom:14px;right:14px;z-index:2;pointer-events:none;opacity:0.7"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg></span>
-        </div>
-
-        <!-- AFTER slot -->
-        <div id="ba-after" style="position:relative;aspect-ratio:10/9;cursor:zoom-in" onclick="baOpen('after')">
-          <div id="ba-after-media" style="width:100%;height:100%;position:absolute;inset:0"></div>
-          <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.4) 0%,transparent 45%);pointer-events:none;z-index:1"></div>
-          <span style="position:absolute;top:18px;right:18px;z-index:2;background:var(--accent);color:#fff;font-size:0.6rem;font-weight:800;letter-spacing:0.16em;padding:6px 13px;border-radius:6px">AFTER</span>
-          <span style="position:absolute;bottom:14px;right:14px;z-index:2;pointer-events:none;opacity:0.7"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg></span>
-        </div>
-
-        <!-- Divider -->
-        <div style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--accent);transform:translateX(-50%);z-index:3"></div>
-        <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:4;width:42px;height:42px;border-radius:50%;background:var(--accent);border:3px solid #111;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,0.5)">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </div>
-
+      <!-- Panel grid: 4 cols desktop / 1 col mobile -->
+      <div id="ba-grid" style="display:grid;gap:10px;transition:opacity 0.35s">
+        <div class="ba-slot"></div>
+        <div class="ba-slot"></div>
+        <div class="ba-slot"></div>
+        <div class="ba-slot"></div>
       </div>
 
       <!-- Navigation -->
@@ -459,105 +440,33 @@
 
     </div>
     <style>
-      @media(max-width:580px){
-        #ba-wrap{grid-template-columns:1fr !important;border-radius:12px !important}
-        #ba-before,#ba-after{aspect-ratio:5/4 !important}
-        #ba-wrap > div[style*="top:0;bottom:0"]{top:50% !important;bottom:auto !important;left:0 !important;right:0 !important;width:100% !important;height:2px !important;transform:translateY(-50%) !important}
-        #ba-wrap > div[style*="top:50%;left:50%"]{transform:translate(-50%,-50%) rotate(90deg) !important}
-      }
+      @media(min-width:769px){#ba-grid{grid-template-columns:repeat(4,1fr)!important}#ba-label{display:none!important}}
+      @media(max-width:768px){#ba-grid{grid-template-columns:1fr!important}}
     </style>
     <script>
     (function(){
       var pairs = [
-        {
-          label: 'Interior Repaint · North York',
-          before: '<video src="after-grey-room.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)"></video>',
-          after:  '<video src="before-blue-room.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>'
-        },
-        {
-          label: 'Exterior Deck Stain · North York',
-          before: '<img src="ba-deck-before.webp" alt="Deck before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',
-          after:  '<img src="ba-deck-after.webp" alt="Deck after" style="width:100%;height:100%;object-fit:cover;display:block">'
-        },
-        {
-          label: 'Garage Interior · North York',
-          before: '<img src="ba-garage-before.webp" alt="Garage before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',
-          after:  '<video src="ba-garage-after.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>'
-        },
-        {
-          label: 'Front Porch Repaint · Toronto',
-          before: '<img src="ba-porch-before.webp" alt="Porch before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',
-          after:  '<img src="ba-porch-after.webp" alt="Porch after" style="width:100%;height:100%;object-fit:cover;display:block">'
-        },
-        {
-          label: 'Interior Repaint · Toronto',
-          before: '<video src="ba-vid-a.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)"></video>',
-          after:  '<video src="ba-vid-b.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>'
-        },
-        {
-          label: 'Front Door Refinish · Toronto',
-          before: '<img src="ba-door-before.webp" alt="Door before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',
-          after:  '<img src="ba-door-after.webp" alt="Door after" style="width:100%;height:100%;object-fit:cover;display:block">'
-        },
-        {
-          label: 'Hallway Repaint · Toronto',
-          before: '<img src="ba-hallway-before.webp" alt="Hallway before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',
-          after:  '<img src="ba-hallway-after.webp" alt="Hallway after" style="width:100%;height:100%;object-fit:cover;display:block">'
-        },
-        {
-          label: 'Wallpaper Removal & Repaint · Toronto',
-          before: '<img src="ba-bathroom-before.webp" alt="Bathroom before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',
-          after:  '<img src="ba-bathroom-after.webp" alt="Bathroom after" style="width:100%;height:100%;object-fit:cover;display:block">'
-        }
+        {label:'Interior Repaint · North York',before:'<video src="after-grey-room.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)"></video>',after:'<video src="before-blue-room.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>'},
+        {label:'Exterior Deck Stain · North York',before:'<img src="ba-deck-before.webp" alt="Deck before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<img src="ba-deck-after.webp" alt="Deck after" style="width:100%;height:100%;object-fit:cover;display:block">'},
+        {label:'Garage Interior · North York',before:'<img src="ba-garage-before.webp" alt="Garage before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<video src="ba-garage-after.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>'},
+        {label:'Front Porch Repaint · Toronto',before:'<img src="ba-porch-before.webp" alt="Porch before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<img src="ba-porch-after.webp" alt="Porch after" style="width:100%;height:100%;object-fit:cover;display:block">'},
+        {label:'Interior Repaint · Toronto',before:'<video src="ba-vid-a.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)"></video>',after:'<video src="ba-vid-b.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>'},
+        {label:'Front Door Refinish · Toronto',before:'<img src="ba-door-before.webp" alt="Door before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<img src="ba-door-after.webp" alt="Door after" style="width:100%;height:100%;object-fit:cover;display:block">'},
+        {label:'Hallway Repaint · Toronto',before:'<img src="ba-hallway-before.webp" alt="Hallway before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<img src="ba-hallway-after.webp" alt="Hallway after" style="width:100%;height:100%;object-fit:cover;display:block">'},
+        {label:'Wallpaper Removal & Repaint · Toronto',before:'<img src="ba-bathroom-before.webp" alt="Bathroom before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<img src="ba-bathroom-after.webp" alt="Bathroom after" style="width:100%;height:100%;object-fit:cover;display:block">'}
       ];
-      var idx = 0;
-      var wrap = document.getElementById('ba-wrap');
-      var label = document.getElementById('ba-label');
-      var dotsEl = document.getElementById('ba-dots');
 
-      // Build dots
-      pairs.forEach(function(_,i){
-        var d = document.createElement('button');
-        d.setAttribute('aria-label','Go to slide '+(i+1));
-        d.onclick = function(){ baShow(i); };
-        d.style.cssText = 'width:8px;height:8px;border-radius:50%;border:none;cursor:pointer;padding:0;transition:background 0.3s,transform 0.3s';
-        dotsEl.appendChild(d);
-      });
-
-      function baShow(i){
-        idx = i;
-        wrap.style.opacity = '0';
-        label.style.opacity = '0';
-        setTimeout(function(){
-          document.getElementById('ba-before-media').innerHTML = pairs[i].before;
-          document.getElementById('ba-after-media').innerHTML  = pairs[i].after;
-          label.textContent = pairs[i].label;
-          // Autoplay videos
-          var vids = wrap.querySelectorAll('video');
-          vids.forEach(function(v){ v.play && v.play(); });
-          wrap.style.opacity = '1';
-          label.style.opacity = '1';
-          dotsEl.querySelectorAll('button').forEach(function(d,j){
-            d.style.background = j===i ? 'var(--accent)' : 'rgba(255,255,255,0.3)';
-            d.style.transform  = j===i ? 'scale(1.3)' : 'scale(1)';
-          });
-        }, 300);
-      }
-
-      window.baNav = function(dir){
-        baShow((idx + dir + pairs.length) % pairs.length);
-      };
-
-      // Build flat gallery: [before0, after0, before1, after1, ...]
+      // Flat gallery for lightbox
       var gallery = [];
       pairs.forEach(function(p){
-        gallery.push({ html: p.before, label: p.label, side: 'BEFORE' });
-        gallery.push({ html: p.after,  label: p.label, side: 'AFTER'  });
+        gallery.push({html:p.before,label:p.label,side:'BEFORE'});
+        gallery.push({html:p.after,label:p.label,side:'AFTER'});
       });
       var lbIdx = 0;
 
+      // --- Lightbox ---
       function lbShow(i){
-        lbIdx = (i + gallery.length) % gallery.length;
+        lbIdx = (i+gallery.length)%gallery.length;
         var item = gallery[lbIdx];
         var html = item.html
           .replace(/filter:[^;'"]+;?/g,'')
@@ -571,57 +480,133 @@
           if(v){ v.muted=true; v.loop=true; v.play(); }
           content.style.opacity = '1';
         }, 180);
-        // Update badge
         var badge = document.getElementById('ba-lb-badge');
         badge.textContent = item.side;
-        badge.style.background = item.side === 'AFTER' ? 'var(--accent)' : 'rgba(0,0,0,0.72)';
+        badge.style.background = item.side==='AFTER' ? 'var(--accent)' : 'rgba(0,0,0,0.72)';
         document.getElementById('ba-lb-label').textContent = item.label;
-        // Update counter
-        document.getElementById('ba-lb-counter').textContent = (lbIdx+1) + ' / ' + gallery.length;
+        document.getElementById('ba-lb-counter').textContent = (lbIdx+1)+' / '+gallery.length;
       }
-
-      window.baOpen = function(side){
-        var startIdx = idx * 2 + (side === 'after' ? 1 : 0);
+      window.lbNav = function(dir){ lbShow(lbIdx+dir); };
+      window.baOpen = function(pairIdx,side){
         var lb = document.getElementById('ba-lightbox');
         lb.style.display = 'flex';
         document.body.style.overflow = 'hidden';
-        lbShow(startIdx);
+        lbShow(pairIdx*2+(side||0));
       };
-
-      window.lbNav = function(dir){
-        lbShow(lbIdx + dir);
-      };
-
       window.baClose = function(){
-        var lb = document.getElementById('ba-lightbox');
-        lb.style.display = 'none';
+        document.getElementById('ba-lightbox').style.display = 'none';
         document.getElementById('ba-lb-content').innerHTML = '';
         document.body.style.overflow = '';
       };
-
-      // Keyboard navigation
-      document.addEventListener('keydown', function(e){
-        var lb = document.getElementById('ba-lightbox');
-        if(lb.style.display === 'none') return;
-        if(e.key === 'Escape')     window.baClose();
-        if(e.key === 'ArrowLeft')  window.lbNav(-1);
-        if(e.key === 'ArrowRight') window.lbNav(1);
+      document.addEventListener('keydown',function(e){
+        if(document.getElementById('ba-lightbox').style.display==='none') return;
+        if(e.key==='Escape') window.baClose();
+        if(e.key==='ArrowLeft') window.lbNav(-1);
+        if(e.key==='ArrowRight') window.lbNav(1);
       });
-
-      // Touch/swipe support
       var lbTouchX = null;
-      document.addEventListener('touchstart', function(e){
+      document.addEventListener('touchstart',function(e){
         if(document.getElementById('ba-lightbox').style.display==='none') return;
         lbTouchX = e.touches[0].clientX;
-      }, {passive:true});
-      document.addEventListener('touchend', function(e){
-        if(document.getElementById('ba-lightbox').style.display==='none' || lbTouchX===null) return;
+      },{passive:true});
+      document.addEventListener('touchend',function(e){
+        if(document.getElementById('ba-lightbox').style.display==='none'||lbTouchX===null) return;
         var dx = e.changedTouches[0].clientX - lbTouchX;
-        if(Math.abs(dx) > 40) window.lbNav(dx < 0 ? 1 : -1);
+        if(Math.abs(dx)>40) window.lbNav(dx<0?1:-1);
         lbTouchX = null;
-      }, {passive:true});
+      },{passive:true});
 
-      baShow(0);
+      // --- Carousel (4-per-page desktop, 1-per-page mobile) ---
+      var page = 0;
+      var grid = document.getElementById('ba-grid');
+      var baLabelEl = document.getElementById('ba-label');
+      var dotsEl = document.getElementById('ba-dots');
+
+      function isMobile(){ return window.innerWidth < 769; }
+      function perPage(){ return isMobile() ? 1 : 4; }
+      function totalPages(){ return Math.ceil(pairs.length / perPage()); }
+
+      function prepMedia(html){
+        return html.replace(/width:100%;height:100%;object-fit:cover;display:block/g,
+          'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block');
+      }
+
+      function makeCard(pi){
+        var p = pairs[pi];
+        var mob = isMobile();
+        var ar = mob ? '10/9' : '1/1';
+        var br = mob ? '16' : '12';
+        var tp = mob ? '18' : '10';
+        var fs = mob ? '0.6rem' : '0.52rem';
+        var pd = mob ? '6px 13px' : '4px 9px';
+        var aw = mob ? '42' : '28';
+        var iw = mob ? '15' : '10';
+        return '<div style="position:relative;display:grid;grid-template-columns:1fr 1fr;aspect-ratio:'+ar+';border-radius:'+br+'px;overflow:hidden;border:1px solid rgba(255,255,255,0.08);box-shadow:0 16px 48px rgba(0,0,0,0.5)">'
+          +'<div style="position:relative;overflow:hidden;cursor:zoom-in" onclick="baOpen('+pi+',0)">'
+            +'<div style="position:absolute;inset:0">'+prepMedia(p.before)+'</div>'
+            +'<div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.5) 0%,transparent 45%);pointer-events:none;z-index:1"></div>'
+            +'<span style="position:absolute;top:'+tp+'px;left:'+tp+'px;z-index:2;background:rgba(0,0,0,0.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.92);font-size:'+fs+';font-weight:800;letter-spacing:0.14em;padding:'+pd+';border-radius:5px;pointer-events:none">BEFORE</span>'
+          +'</div>'
+          +'<div style="position:relative;overflow:hidden;cursor:zoom-in" onclick="baOpen('+pi+',1)">'
+            +'<div style="position:absolute;inset:0">'+prepMedia(p.after)+'</div>'
+            +'<div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.4) 0%,transparent 45%);pointer-events:none;z-index:1"></div>'
+            +'<span style="position:absolute;top:'+tp+'px;right:'+tp+'px;z-index:2;background:var(--accent);color:#fff;font-size:'+fs+';font-weight:800;letter-spacing:0.14em;padding:'+pd+';border-radius:5px;pointer-events:none">AFTER</span>'
+          +'</div>'
+          +'<div style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--accent);transform:translateX(-50%);z-index:3;pointer-events:none"></div>'
+          +'<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:4;width:'+aw+'px;height:'+aw+'px;border-radius:50%;background:var(--accent);border:'+(mob?'3':'2')+'px solid #111;display:flex;align-items:center;justify-content:center;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,0.5)">'
+            +'<svg width="'+iw+'" height="'+iw+'" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>'
+          +'</div>'
+          +(mob
+            ? '<span style="position:absolute;bottom:14px;right:14px;z-index:2;pointer-events:none;opacity:0.7"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg></span>'
+            : '<div style="position:absolute;bottom:0;left:0;right:0;padding:7px 10px;background:linear-gradient(to top,rgba(0,0,0,0.75),transparent);z-index:3;pointer-events:none"><p style="color:rgba(255,255,255,0.72);font-size:0.57rem;font-weight:700;letter-spacing:0.07em;text-transform:uppercase;margin:0;line-height:1.3">'+p.label+'</p></div>')
+          +'</div>';
+      }
+
+      function baShowPage(p){
+        var tp = totalPages();
+        page = ((p%tp)+tp)%tp;
+        grid.style.opacity = '0';
+        if(baLabelEl) baLabelEl.style.opacity = '0';
+        setTimeout(function(){
+          var n = perPage();
+          grid.querySelectorAll('.ba-slot').forEach(function(slot,s){
+            var pi = page*n+s;
+            if(s<n && pi<pairs.length){
+              slot.innerHTML = makeCard(pi);
+              slot.style.display = '';
+              slot.querySelectorAll('video').forEach(function(v){ v.muted=true; v.loop=true; v.play&&v.play(); });
+            } else {
+              slot.innerHTML = '';
+              slot.style.display = 'none';
+            }
+          });
+          if(isMobile()&&baLabelEl){ baLabelEl.textContent=pairs[page].label; baLabelEl.style.opacity='1'; }
+          var tp2 = totalPages();
+          dotsEl.innerHTML = '';
+          for(var i=0;i<tp2;i++){
+            (function(i){
+              var d = document.createElement('button');
+              d.setAttribute('aria-label','Page '+(i+1));
+              d.onclick = function(){ baShowPage(i); };
+              d.style.cssText = 'width:8px;height:8px;border-radius:50%;border:none;cursor:pointer;padding:0;transition:background 0.3s,transform 0.3s';
+              d.style.background = i===page ? 'var(--accent)' : 'rgba(255,255,255,0.3)';
+              d.style.transform = i===page ? 'scale(1.3)' : 'scale(1)';
+              dotsEl.appendChild(d);
+            })(i);
+          }
+          grid.style.opacity = '1';
+        }, 300);
+      }
+
+      window.baNav = function(dir){ baShowPage(page+dir); };
+
+      baShowPage(0);
+
+      var lastMobile = isMobile();
+      window.addEventListener('resize',function(){
+        var now = isMobile();
+        if(now!==lastMobile){ lastMobile=now; page=0; baShowPage(0); }
+      });
     })();
     </script>
   </section>
