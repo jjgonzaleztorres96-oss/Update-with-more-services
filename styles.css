@@ -4646,7 +4646,7 @@ nav.nav--scrolled {
   .svc-intro .area-stat:nth-last-child(-n+2) { border-bottom: 0; }
 }
 @media (max-width: 600px) {
-  .svc-hero { height: auto; aspect-ratio: 4 / 3; min-height: 280px; }
+  .svc-hero { height: auto; aspect-ratio: 4 / 3; min-height: 280px; width: 100%; }
   .svc-body-inner { padding: 0 20px 60px; }
   .svc-step { grid-template-columns: 40px 1fr; gap: 16px; }
   .svc-step-num { font-size: 1.2rem; }
@@ -4965,4 +4965,8 @@ nav.nav--scrolled {
   .area-svc-item {
     padding: 28px 24px;
   }
+}
+
+@media (max-width: 600px) {
+  .btn { white-space: normal; text-align: center; justify-content: center; max-width: 100%; }
 }

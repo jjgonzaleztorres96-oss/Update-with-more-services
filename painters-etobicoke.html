@@ -395,11 +395,13 @@
       .ny-svc-row { grid-template-columns: 1fr !important; gap: 24px !important; }
       .ny-svc-sticky { position: static !important; display: flex !important; align-items: center !important; gap: 16px !important; }
       .ny-est-grid { grid-template-columns: 1fr !important; }
+      .ny-est-grid > div { min-width: 0; }
       .ny-process-grid { grid-template-columns: repeat(2,1fr) !important; }
       .ny-process-grid > div { border-right: none !important; border-bottom: 1px solid var(--linen-2); }
       .ny-process-grid > div:nth-last-child(-n+2) { border-bottom: none !important; }
       .ny-serving-grid { grid-template-columns: 1fr !important; }
       .ny-cta-grid { grid-template-columns: 1fr !important; }
+      .ny-cta-grid > div { min-width: 0; }
     }
     @media (max-width: 600px) {
       .ny-trust-strip { grid-template-columns: repeat(2, 1fr) !important; }
