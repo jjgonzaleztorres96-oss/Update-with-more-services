@@ -15,3 +15,7 @@ _inject_estimate.py
 
 # Docs
 HANDOFF.md
+
+# Internal docs
+docs/
+CLAUDE.md
