@@ -509,6 +509,8 @@ nav {
   margin: 0 2px;
 }
 
+h1.hero-eyebrow { font-family: inherit; font-size: inherit; font-weight: inherit; line-height: inherit; letter-spacing: normal; }
+
 .eyebrow-text {
   font-size: 0.68rem;
   font-weight: 600;
@@ -517,7 +519,8 @@ nav {
   color: #fff;
 }
 
-.hero h1 {
+.hero .hero-title {
+  font-family: 'Carlito', Arial, sans-serif;
   font-size: clamp(2.6rem, 3.5vw, 3.6rem);
   font-weight: 800;
   line-height: 1.1;
@@ -526,7 +529,7 @@ nav {
   margin-bottom: 20px;
 }
 
-.hero h1 em {
+.hero .hero-title em {
   font-family: 'Noto Serif', Georgia, serif;
   font-style: italic;
   color: var(--accent);
@@ -3662,7 +3665,7 @@ a.areas-city-cell .area-city-desc {
   .hero-content { padding: 52px 24px 120px; }
   .hero-copy { max-width: 100%; text-align: left; }
   .hero-eyebrow { justify-content: flex-start; margin-top: 20px; margin-bottom: 20px; }
-  .hero h1 { font-size: clamp(2.2rem, 7.5vw, 3rem); line-height: 1.1; margin-bottom: 20px; }
+  .hero .hero-title { font-size: clamp(2.2rem, 7.5vw, 3rem); line-height: 1.1; margin-bottom: 20px; }
   .hero-sub { display: block; font-size: 0.95rem; max-width: 100%; margin-bottom: 24px; }
   .hero-actions { flex-direction: column; gap: 12px; margin-bottom: 0; }
   .hero-actions .btn { display: block; text-align: center; width: 100%; box-sizing: border-box; }
@@ -4118,7 +4121,7 @@ textarea.est-input { resize: vertical; min-height: 72px; }
 .hero-eyebrow {
   animation: heroFadeUp 0.72s cubic-bezier(0.22, 0.61, 0.36, 1) 0.2s both;
 }
-.hero h1 {
+.hero .hero-title {
   animation: heroFadeUp 0.80s cubic-bezier(0.22, 0.61, 0.36, 1) 0.38s both;
 }
 .hero-sub {
@@ -4209,7 +4212,7 @@ nav.nav--scrolled {
 
 /* ── Respect reduced motion ── */
 @media (prefers-reduced-motion: reduce) {
-  .hero-eyebrow, .hero h1, .hero-sub, .hero-actions, .hero-trust { animation: none; }
+  .hero-eyebrow, .hero .hero-title, .hero-sub, .hero-actions, .hero-trust { animation: none; }
   .will-animate, .will-animate-left, .will-animate-right {
     opacity: 1;
     transform: none;
@@ -4969,4 +4972,26 @@ nav.nav--scrolled {
 
 @media (max-width: 600px) {
   .btn { white-space: normal; text-align: center; justify-content: center; max-width: 100%; }
+}
+
+/* Homepage service areas (reuses the Areas page grid) */
+.areas-page-section.home-areas { padding: 96px 32px 32px; }
+.home-areas .areas-page-title { font-size: clamp(2.2rem, 3.5vw, 3.1rem); }
+@media (max-width: 600px) {
+  .areas-page-section.home-areas { padding: 64px 20px 8px; }
+  .home-areas .areas-page-title { font-size: 2rem; }
+}
+
+/* Footer city links look like the old plain list */
+.footer-col ul.footer-areas a { font-size: inherit; color: inherit; }
+.footer-col ul.footer-areas a:hover { color: var(--accent); }
+
+/* Service page H1 location line + in-text links */
+.svc-hero-h1-loc { display: block; font-size: 0.5em; font-weight: 600; letter-spacing: 0; color: rgba(255,255,255,0.85); margin-top: 10px; }
+.svc-inline-link { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.svc-inline-link:hover { color: var(--dark); }
+h1.blog-listing-title { font-family: 'Noto Serif', Georgia, serif; color: var(--dark); }
+@media (max-width: 600px) {
+  h1.hero-eyebrow .eyebrow-pipe, h1.hero-eyebrow .eyebrow-since { display: none; }
+  h1.hero-eyebrow .eyebrow-text { letter-spacing: 0.1em; }
 }
