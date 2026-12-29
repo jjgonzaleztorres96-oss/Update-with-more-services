@@ -451,12 +451,12 @@
     <script>
     (function(){
       var pairs = [
-        {label:'Interior Repaint · North York',before:'<video src="after-grey-room.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)"></video>',after:'<video src="before-blue-room.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>'},
-        {label:'Condo Accent Wall · North York',before:'<video src="ba-accent-before.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)"></video>',after:'<video src="ba-accent-after.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>'},
+        {label:'Interior Repaint · North York',before:'<video src="after-grey-room.mp4" muted loop playsinline preload="none" poster="ba-poster-after-grey-room.webp" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)"></video>',after:'<video src="before-blue-room.mp4" muted loop playsinline preload="none" poster="ba-poster-before-blue-room.webp" style="width:100%;height:100%;object-fit:cover;display:block"></video>'},
+        {label:'Condo Accent Wall · North York',before:'<video src="ba-accent-before.mp4" muted loop playsinline preload="none" poster="ba-poster-ba-accent-before.webp" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)"></video>',after:'<video src="ba-accent-after.mp4" muted loop playsinline preload="none" poster="ba-poster-ba-accent-after.webp" style="width:100%;height:100%;object-fit:cover;display:block"></video>'},
         {label:'Exterior Deck Stain · North York',before:'<img src="ba-deck-before.webp" alt="Deck before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<img src="ba-deck-after.webp" alt="Deck after" style="width:100%;height:100%;object-fit:cover;display:block">'},
-        {label:'Garage Interior · North York',before:'<img src="ba-garage-before.webp" alt="Garage before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<video src="ba-garage-after.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>'},
+        {label:'Garage Interior · North York',before:'<img src="ba-garage-before.webp" alt="Garage before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<video src="ba-garage-after.mp4" muted loop playsinline preload="none" poster="ba-poster-ba-garage-after.webp" style="width:100%;height:100%;object-fit:cover;display:block"></video>'},
         {label:'Front Porch Repaint · Toronto',before:'<img src="ba-porch-before.webp" alt="Porch before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<img src="ba-porch-after.webp" alt="Porch after" style="width:100%;height:100%;object-fit:cover;display:block">'},
-        {label:'Interior Repaint · Toronto',before:'<video src="ba-vid-a.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)"></video>',after:'<video src="ba-vid-b.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block"></video>'},
+        {label:'Interior Repaint · Toronto',before:'<video src="ba-vid-a.mp4" muted loop playsinline preload="none" poster="ba-poster-ba-vid-a.webp" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)"></video>',after:'<video src="ba-vid-b.mp4" muted loop playsinline preload="none" poster="ba-poster-ba-vid-b.webp" style="width:100%;height:100%;object-fit:cover;display:block"></video>'},
         {label:'Front Door Refinish · Toronto',before:'<img src="ba-door-before.webp" alt="Door before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<img src="ba-door-after.webp" alt="Door after" style="width:100%;height:100%;object-fit:cover;display:block">'},
         {label:'Hallway Repaint · Toronto',before:'<img src="ba-hallway-before.webp" alt="Hallway before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<img src="ba-hallway-after.webp" alt="Hallway after" style="width:100%;height:100%;object-fit:cover;display:block">'},
         {label:'Wallpaper Removal & Repaint · Toronto',before:'<img src="ba-bathroom-before.webp" alt="Bathroom before" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.82) saturate(0.8)">',after:'<img src="ba-bathroom-after.webp" alt="Bathroom after" style="width:100%;height:100%;object-fit:cover;display:block">'}
@@ -546,6 +546,17 @@
       var baLabelEl = document.getElementById('ba-label');
       var dotsEl = document.getElementById('ba-dots');
 
+      // Videos only load and play while the before/after section is on screen
+      var baInView = false;
+      if('IntersectionObserver' in window){
+        new IntersectionObserver(function(es){
+          baInView = es[0].isIntersecting;
+          grid.querySelectorAll('video').forEach(function(v){
+            if(baInView){ var pr=v.play&&v.play(); if(pr&&pr.catch) pr.catch(function(){}); } else { v.pause(); }
+          });
+        },{rootMargin:'200px 0px'}).observe(grid);
+      } else { baInView = true; }
+
       function isMobile(){ return window.innerWidth < 769; }
       function perPage(){ return isMobile() ? 1 : 4; }
       function totalPages(){ return Math.ceil(pairs.length / perPage()); }
@@ -598,7 +609,7 @@
             if(s<n && pi<pairs.length){
               slot.innerHTML = makeCard(pi);
               slot.style.display = '';
-              slot.querySelectorAll('video').forEach(function(v){ v.muted=true; v.loop=true; v.play&&v.play(); });
+              slot.querySelectorAll('video').forEach(function(v){ v.muted=true; v.loop=true; if(baInView&&v.play) v.play(); });
             } else {
               slot.innerHTML = '';
               slot.style.display = 'none';
