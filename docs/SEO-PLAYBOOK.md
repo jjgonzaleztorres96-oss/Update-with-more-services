@@ -122,7 +122,12 @@ From Google's [Search Status Dashboard](https://status.search.google.com/product
 
 ---
 
-## 6. Known gaps in this playbook
+## 6. Change log
+
+- **2026-12-29, Step 1 (technical, no visible change):** new title and meta description patterns. Homepage: "Painting Company in Toronto & the GTA". Services: "[Service] in Toronto & North York". City pages: "House Painters in [City], ON". Plus About, Services, Gallery, Areas and Blog. Every public page now has Open Graph and Twitter tags. Share images: `og-default.jpg` (1200×630, from the homepage hero) and `og-[service].jpg` per service page. Homepage `LocalBusiness` data: real Facebook URL, TikTok added, project photos as `image`. Service schema `areaServed` is now Toronto + North York. Verified pixel-identical on desktop and mobile for all pages (the homepage carousel region varies between captures regardless).
+- **Baseline for measuring:** compare Search Console impressions and click-through rate per page from 2027-01-05 onward against the 4 weeks before 2026-12-29. Expect noise from the January 2027 core update.
+
+## 7. Known gaps in this playbook
 
 - Built from search-engine excerpts of the sources above. The live pages could not be opened from the work environment (its network policy blocks them), so exact wording should be confirmed on the pages themselves.
 - Has no Search Console, Google Business Profile, rank tracking or backlink data yet. Add findings from those when available.
