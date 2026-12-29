@@ -41,7 +41,7 @@ From BrightLocal's 2026 Local Consumer Review Survey (1,002 US adults; [source](
 - 89% expect the owner to **reply to reviews**. 42% would avoid a business that never replies.
 - 45% now ask AI tools for local business recommendations (up from 6% in 2025).
 
-**Rules:** never buy, swap or incentivize reviews; it breaks Google's policy and risks the profile. Ask every happy customer, at the end of every job, with a direct review link. Reply to every review.
+**Rules:** never buy, swap or incentivize reviews; it breaks Google's policy and risks the profile. Ask every customer (not only happy ones: selective asking is "review gating" and breaks Google policy), at the end of every job, with a direct review link. Reply to every review.
 
 ### Normal search results (the website)
 
