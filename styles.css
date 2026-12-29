@@ -4995,3 +4995,7 @@ h1.blog-listing-title { font-family: 'Noto Serif', Georgia, serif; color: var(--
   h1.hero-eyebrow .eyebrow-pipe, h1.hero-eyebrow .eyebrow-since { display: none; }
   h1.hero-eyebrow .eyebrow-text { letter-spacing: 0.1em; }
 }
+
+/* In-text links in blog posts */
+.post-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.post-body a:hover { color: var(--dark); }

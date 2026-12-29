@@ -4,8 +4,53 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "cornerstonepropainting.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "cornerstonepropainting.com"
+        }
+      ],
       "destination": "https://www.cornerstonepropainting.com/$1",
+      "permanent": true
+    },
+    {
+      "source": "/blog-professional-painters-north-york",
+      "destination": "/blog-how-long-does-painting-take-north-york",
+      "permanent": true
+    },
+    {
+      "source": "/blog-professional-painters-north-york.html",
+      "destination": "/blog-how-long-does-painting-take-north-york",
+      "permanent": true
+    },
+    {
+      "source": "/blog-north-york-house-and-commercial-painters",
+      "destination": "/blog-north-york-commercial-painters",
+      "permanent": true
+    },
+    {
+      "source": "/blog-north-york-house-and-commercial-painters.html",
+      "destination": "/blog-north-york-commercial-painters",
+      "permanent": true
+    },
+    {
+      "source": "/blog-trying-to-find-painters-north-york",
+      "destination": "/blog-trusted-painters-north-york",
+      "permanent": true
+    },
+    {
+      "source": "/blog-trying-to-find-painters-north-york.html",
+      "destination": "/blog-trusted-painters-north-york",
+      "permanent": true
+    },
+    {
+      "source": "/blog-north-york-house-painters",
+      "destination": "/blog-trusted-painters-north-york",
+      "permanent": true
+    },
+    {
+      "source": "/blog-north-york-house-painters.html",
+      "destination": "/blog-trusted-painters-north-york",
       "permanent": true
     }
   ]
